@@ -1,6 +1,6 @@
 ---
 import { perfil, whatsappUrl as whatsapp } from '../config';
-const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
+const hayCanales = perfil.email || perfil.linkedin || whatsapp;
 ---
 
 <div class="contacto">
@@ -20,7 +20,6 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
               <button type="button" class="copiar" data-copiar={perfil.email}>Copiar</button>
             </li>
           )}
-          {perfil.cv && <li><a href={perfil.cv} target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a></li>}
         </ul>
       </div>
     )}

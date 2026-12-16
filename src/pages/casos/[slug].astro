@@ -62,7 +62,7 @@ const ficha = [
         <h2 class="resultados__titulo" data-reveal set:html={tituloResultados} />
         <ul class="metricas">
           {d.resultados.map((r, i) => (
-            <li data-reveal style={`--delay:${i * 0.12}s`}>
+            <li data-reveal data-delay={`${i * 0.12}s`}>
               <span class="metricas__valor" data-contar={r.valor}>{r.valor}</span>
               <p>{r.texto}</p>
             </li>

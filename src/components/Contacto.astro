@@ -33,19 +33,19 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 
     <div class="campo">
       <label for="c-nombre">Nombres y apellidos</label>
-      <input id="c-nombre" name="name" type="text" autocomplete="name" required aria-describedby="c-nombre-error" />
+      <input id="c-nombre" name="name" type="text" maxlength="120" autocomplete="name" required aria-describedby="c-nombre-error" />
       <p class="campo__error" id="c-nombre-error" data-vacio="Escribe tus nombres y apellidos."></p>
     </div>
 
     <div class="campo">
       <label for="c-correo">Email</label>
-      <input id="c-correo" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="c-correo-error" />
+      <input id="c-correo" name="email" type="email" maxlength="254" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="c-correo-error" />
       <p class="campo__error" id="c-correo-error" data-vacio="Escribe tu email." data-invalido="Revisa el email. Debe tener este formato: nombre@empresa.com"></p>
     </div>
 
     <div class="campo">
       <label for="c-mensaje">¿En qué puedo ayudarte?</label>
-      <textarea id="c-mensaje" name="message" rows="5" placeholder="Por ejemplo: busco UX Writer para una fintech y me gustaría agendar una entrevista." required aria-describedby="c-mensaje-error"></textarea>
+      <textarea id="c-mensaje" name="message" rows="5" maxlength="3000" placeholder="Por ejemplo: busco UX Writer para una fintech y me gustaría agendar una entrevista." required aria-describedby="c-mensaje-error"></textarea>
       <p class="campo__error" id="c-mensaje-error" data-vacio="Cuéntame en qué puedo ayudarte."></p>
     </div>
 

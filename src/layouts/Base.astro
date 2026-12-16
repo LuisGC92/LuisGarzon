@@ -31,6 +31,7 @@ const anio = new Date().getFullYear();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
@@ -90,6 +91,10 @@ const anio = new Date().getFullYear();
     <script>
       // Revelado progresivo al hacer scroll. Los bloques del Markdown se marcan aquí,
       // antes de observar, para que ninguno quede oculto.
+      // Variables por elemento. Van como data-* y no como style="" para cumplir la CSP.
+      document.querySelectorAll<HTMLElement>('[data-delay]').forEach((el) => el.style.setProperty('--delay', el.dataset.delay!));
+      document.querySelectorAll<HTMLElement>('[data-escala]').forEach((el) => el.style.setProperty('--escala', el.dataset.escala!));
+
       document.querySelectorAll('#prosa > *').forEach((el) => el.setAttribute('data-reveal', ''));
       const io = new IntersectionObserver(
         (entradas) => entradas.forEach((e) => {

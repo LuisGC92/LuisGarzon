@@ -22,7 +22,7 @@ const habilidades = [
 
       <div class="habilidades">
         {habilidades.map((h, i) => (
-          <div data-reveal style={`--delay:${i * 0.1}s`}>
+          <div data-reveal data-delay={`${i * 0.1}s`}>
             <h2>{h.grupo}</h2>
             <ul>{h.items.map((it) => <li>{it}</li>)}</ul>
           </div>

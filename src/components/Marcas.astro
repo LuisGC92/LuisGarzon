@@ -32,7 +32,7 @@ const marcas = [
       {[0, 1].map((copia) => (
         <ul class="marcas__lista" aria-hidden={copia === 1 ? 'true' : undefined}>
           {marcas.map((m) => (
-            <li class="marca-logo" tabindex={copia === 0 ? 0 : -1} style={`--escala:${m.escala}`}>
+            <li class="marca-logo" tabindex={copia === 0 ? 0 : -1} data-escala={m.escala}>
               <img src={url(`/marcas/${m.archivo}`)} alt={copia === 0 ? m.nombre : ''} loading="lazy" decoding="async" draggable="false" />
             </li>
           ))}
@@ -88,7 +88,7 @@ const marcas = [
   }
   /* Caja fija con object-fit: cada logo, SVG o imagen, se ajusta sin recortarse. */
   .marca-logo img {
-    width: 72%; height: calc(40% * var(--escala)); min-width: 0; min-height: 0; object-fit: contain;
+    width: 72%; height: calc(40% * var(--escala, 1)); min-width: 0; min-height: 0; object-fit: contain;
     filter: grayscale(1) contrast(1.15); opacity: 0.72;
     transition: filter 0.45s var(--ease), opacity 0.45s var(--ease), transform 0.45s var(--ease);
     user-select: none;

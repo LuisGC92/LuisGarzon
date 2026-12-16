@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { perfil, url, whatsappUrl } from '../config';
 import Contacto from '../components/Contacto.astro';
+import HeroTecleo from '../components/HeroTecleo.astro';
 
 interface Props {
   titulo?: string;
@@ -82,7 +83,9 @@ const anio = new Date().getFullYear();
     <footer class="pie" id="contacto">
       <div class="contenedor">
         <Contacto>
-          <p class="pie__cta" data-reveal>Hablemos de <em class="serif">contenido</em> que funciona</p>
+          <div class="pie__cta">
+            <HeroTecleo como="p" base="Hablemos de contenido" opciones={['que funciona']} />
+          </div>
         </Contacto>
         <p class="pie__legal">© {anio} {perfil.nombre}. Todos los derechos reservados.</p>
       </div>
@@ -188,7 +191,8 @@ const anio = new Date().getFullYear();
   }
 
   .pie { margin-top: clamp(6rem, 14vw, 10rem); padding-block: clamp(4rem, 8vw, 6rem) 2rem; border-top: 1px solid var(--borde); }
-  .pie__cta { font-family: var(--display); font-weight: 600; letter-spacing: -0.04em; line-height: 1; font-size: clamp(2.5rem, 8vw, 6rem); margin: 0 0 2rem; max-width: 14ch; }
-  @media (min-width: 52rem) { .pie__cta { font-size: clamp(3rem, 5.2vw, 4.75rem); } }
+  /* Cierre con el mismo titular de puntos del hero: apertura y cierre hablan igual. */
+  .pie__cta { --ht-tam: clamp(2.5rem, 10vw, 4rem); margin: 0 0 2rem; }
+  @media (min-width: 52rem) { .pie__cta { --ht-tam: clamp(3rem, 5.2vw, 4.75rem); } }
   .pie__legal { margin: 4rem 0 0; font-size: 0.8125rem; color: var(--texto-suave); }
 </style>

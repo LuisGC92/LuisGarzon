@@ -102,4 +102,15 @@ const enfoque = [
   .enfoque h3 { font-size: 1.5rem; margin: 2.5rem 0 0.75rem; letter-spacing: -0.03em; }
   .enfoque p { margin: 0; color: var(--texto-suave); }
   @media (min-width: 52rem) { .enfoque { grid-template-columns: repeat(3, 1fr); } }
+
+  /* Mobile y tablet: las tarjetas se apilan al hacer scroll. Cada una se fija bajo la cabecera
+     y la siguiente se desliza encima; el número de la anterior queda a la vista como pestaña. */
+  @media (max-width: 51.99rem) {
+    .enfoque { gap: 1.25rem; }
+    .enfoque li { position: sticky; top: calc(5rem + var(--i, 0) * 3.25rem); padding: 1.5rem; box-shadow: 0 -10px 24px -14px rgb(0 0 0 / 0.18); }
+    .enfoque li:nth-child(1) { --i: 0; }
+    .enfoque li:nth-child(2) { --i: 1; }
+    .enfoque li:nth-child(3) { --i: 2; }
+    .enfoque h3 { margin-top: 1.5rem; }
+  }
 </style>

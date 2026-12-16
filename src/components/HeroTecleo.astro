@@ -11,16 +11,19 @@
  */
 interface Props {
   base: string;
+  /** Con una sola opción, el acento se teclea una vez al entrar en pantalla y queda fijo. */
   opciones: string[];
+  /** Etiqueta del titular: h1 en el hero; p u otra en usos secundarios (solo un h1 por página). */
+  como?: 'h1' | 'h2' | 'p';
 }
-const { base, opciones } = Astro.props;
+const { base, opciones, como: Etiqueta = 'h1' } = Astro.props;
 ---
 
 <div class="ht" data-ht data-opciones={JSON.stringify(opciones)}>
-  <h1 class="ht__titular">
+  <Etiqueta class="ht__titular">
     <span class="ht__base">{base.split(' ').map((p) => <><span class="ht__palabra">{p}</span>{' '}</>)}</span>
     <em class="ht__acento" data-ht-acento>{opciones[0]}</em>
-  </h1>
+  </Etiqueta>
   <canvas class="ht__lienzo" aria-hidden="true"></canvas>
 </div>
 
@@ -51,6 +54,7 @@ const { base, opciones } = Astro.props;
     // Geometría de la línea del acento.
     let acX = 0, acBase = 0, acAsc = 0;
     const medidor = document.createElement('canvas').getContext('2d')!;
+    const unaVez = opciones.length === 1;
     let opcion = 0, prefijo = opciones[0].length, escribiendo = false;
     const anchos: number[][] = []; // anchos[opción][k] = ancho del prefijo de k caracteres
     const raton = { x: -9999, y: -9999, activo: false };
@@ -242,7 +246,19 @@ const { base, opciones } = Astro.props;
     // en unos 2,2 s; se suma margen para notar el cambio. La primera vez se da más tiempo porque
     // el visitante aún está leyendo todo el titular.
     const LECTURA_INICIAL = 4800, LECTURA = 3600;
+    const teclear = async (t: string) => {
+      for (let k = 1; k <= t.length; k++) {
+        prefijo = k; acentoEl.textContent = t.slice(0, k); aplicarPrefijo();
+        await espera(85 * (0.7 + Math.random() * 0.6) + (t[k - 1] === ' ' ? 70 : 0));
+      }
+    };
     const ciclo = async () => {
+      if (unaVez) {
+        // Cierre: la base termina de ensamblarse y el acento se teclea una sola vez.
+        await espera(900);
+        escribiendo = true; await teclear(opciones[0]); escribiendo = false; t0 = performance.now();
+        return;
+      }
       let primeraVuelta = true;
       while (true) {
         await espera(primeraVuelta ? LECTURA_INICIAL : LECTURA);
@@ -251,16 +267,13 @@ const { base, opciones } = Astro.props;
         while (prefijo > 0) { prefijo--; acentoEl.textContent = opciones[opcion].slice(0, prefijo); aplicarPrefijo(); await espera(32); }
         await espera(320);
         opcion = (opcion + 1) % opciones.length;
-        const t = opciones[opcion];
-        for (let k = 1; k <= t.length; k++) {
-          prefijo = k; acentoEl.textContent = t.slice(0, k); aplicarPrefijo();
-          await espera(85 * (0.7 + Math.random() * 0.6) + (t[k - 1] === ' ' ? 70 : 0));
-        }
+        await teclear(opciones[opcion]);
         escribiendo = false; t0 = performance.now();
       }
     };
 
     leerColores();
+    if (unaVez) prefijo = 0;
     muestrear();
     raiz.classList.add('ht--activo');
 
@@ -302,6 +315,7 @@ const { base, opciones } = Astro.props;
     font-size: var(--ht-tam, clamp(2.25rem, 6.6vw, 6rem));
     line-height: 1.04; letter-spacing: -0.045em; max-width: 19ch;
   }
+  p.ht__titular { margin: 0; }
   .ht__palabra { display: inline-block; }
   .ht__acento { display: block; min-height: 1.04em; white-space: nowrap; font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--acento); }
   .ht__lienzo { position: absolute; left: 0; top: 0; pointer-events: none; }

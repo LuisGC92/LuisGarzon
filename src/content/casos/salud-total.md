@@ -4,7 +4,7 @@ anio: 2025
 orden: 1
 resumen: Convertir un proceso legal y clínico —difícil de explicar y más difícil de vivir— en una experiencia que las personas puedan entender, confiar y seguir hasta el final.
 etiquetas: [Estrategia de contenido, Onboarding, Arquitectura de la información]
-portada: /casos/salud-total/test-1.png
+portada: /casos/salud-total/test-1-marco.png
 portadaAlt: Pantalla de inicio de la app de Salud Total con la selección de idioma entre inglés y español.
 rol: UX Writing & Content Design
 alcance: Estrategia de contenido, microcopy y arquitectura de la información
@@ -94,9 +94,9 @@ Con la arquitectura validada, traduje cada *wireframe* a las pantallas reales, d
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/salud-total/onboarding-1.png" alt="Onboarding, paso 1: «Responde algunas preguntas para ayudarnos a personalizar tu caso»." loading="lazy" width="393" height="852">
-<img src="/casos/salud-total/onboarding-2.png" alt="Onboarding, paso 2: «Luego, un especialista te contactará por videollamada para asistirte en tu proceso»." loading="lazy" width="393" height="852">
-<img src="/casos/salud-total/onboarding-3.png" alt="Onboarding, paso 3: «Al finalizar, obtendrás tu informe. Este documento será clave en tu proceso»." loading="lazy" width="393" height="852">
+<img src="/casos/salud-total/onboarding-1-marco.png" alt="Onboarding, paso 1: «Responde algunas preguntas para ayudarnos a personalizar tu caso»." loading="lazy" width="760" height="1585">
+<img src="/casos/salud-total/onboarding-2-marco.png" alt="Onboarding, paso 2: «Luego, un especialista te contactará por videollamada para asistirte en tu proceso»." loading="lazy" width="760" height="1585">
+<img src="/casos/salud-total/onboarding-3-marco.png" alt="Onboarding, paso 3: «Al finalizar, obtendrás tu informe. Este documento será clave en tu proceso»." loading="lazy" width="760" height="1585">
 </div>
 <figcaption><strong>Onboarding:</strong> tres pantallas para fijar expectativas —qué se le va a pedir a la persona y por qué— antes de que comparta cualquier dato sensible.</figcaption>
 </figure>
@@ -105,9 +105,9 @@ Con la arquitectura validada, traduje cada *wireframe* a las pantallas reales, d
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/salud-total/test-1.png" alt="Selección de idioma con la advertencia «Por favor, elige tu idioma para comenzar. No podrás cambiarlo después»." loading="lazy" width="786" height="1704">
-<img src="/casos/salud-total/test-2.png" alt="Índice del cuestionario con secciones como Infancia, Educación, Proceso migratorio, Trabajo, Situaciones difíciles y Actualidad." loading="lazy" width="786" height="1704">
-<img src="/casos/salud-total/test-3.png" alt="Pantalla de inicio de sesión con correo electrónico, contraseña y la opción de continuar con Google." loading="lazy" width="786" height="1704">
+<img src="/casos/salud-total/test-1-marco.png" alt="Selección de idioma con la advertencia «Por favor, elige tu idioma para comenzar. No podrás cambiarlo después»." loading="lazy" width="760" height="1585">
+<img src="/casos/salud-total/test-2-marco.png" alt="Índice del cuestionario con secciones como Infancia, Educación, Proceso migratorio, Trabajo, Situaciones difíciles y Actualidad." loading="lazy" width="760" height="1585">
+<img src="/casos/salud-total/test-3-marco.png" alt="Pantalla de inicio de sesión con correo electrónico, contraseña y la opción de continuar con Google." loading="lazy" width="760" height="1585">
 </div>
 <figcaption>Dos decisiones se probaron directamente con el equipo: la advertencia de que el idioma no se puede cambiar después y los nombres de cada sección del cuestionario, que debían sonar como categorías de vida, no como campos de un formulario.</figcaption>
 </figure>

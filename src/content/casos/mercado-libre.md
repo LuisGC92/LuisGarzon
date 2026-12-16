@@ -2,13 +2,13 @@
 titulo: Mercado Libre y Mercado Pago
 anio: 2024
 orden: 2
-resumen: Crear desde cero las preguntas frecuentes de los métodos de verificación para que las personas pudieran proteger su cuenta y su dinero sin tener que llamar a atención al cliente.
+resumen: FAQ de métodos de verificación, creadas desde cero para que las personas pudieran proteger su cuenta y su dinero sin tener que llamar a atención al cliente.
 etiquetas: [Contenido de ayuda, Seguridad, Localización]
 portada: /casos/mercado-libre/indice.png
 portadaAlt: Centro de ayuda de Mercado Libre con el índice «Métodos de verificación» y un artículo por cada método.
 rol: UX Writing
 alcance: FAQ de métodos de verificación en dos pasos (2FA), de la investigación a la publicación
-equipo: Trabajo individual, con revisión del Project Leader y adaptación al portugués del equipo de Adaptaciones
+equipo: Trabajo individual, en coordinación con otra UX Writer, con revisión del Project Leader y adaptación al portugués del equipo de Adaptaciones
 sitio:
   texto: Centro de ayuda de Mercado Libre
   url: https://www.mercadolibre.com.co/ayuda/33218
@@ -51,6 +51,8 @@ Me reuní con un líder del área de atención al cliente (CX), que me comparti�
 ### Estructurar
 
 Organicé el contenido en tres niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario: «¿Cómo activo…?», «¿Cómo uso…?», «¿Qué hago si no funciona?».
+
+El índice ya tenía un artículo, «¿Para qué sirven los métodos de verificación?», escrito por otra UX Writer. Trabajé con ella para iterarlo, de modo que funcionara como resumen de los seis métodos y llevara a cada uno.
 
 <figure class="galeria">
 <div class="galeria__items">

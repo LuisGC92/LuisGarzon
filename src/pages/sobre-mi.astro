@@ -29,8 +29,10 @@ const habilidades = [
 
     <div class="sobre__cuerpo">
       <div class="sobre__texto" data-reveal>
-        <p>Soy {perfil.nombre}, UX Writer y Content Designer. Vengo de la publicidad y el copywriting, donde aprendí a escribir para persuadir. En el diseño de producto aprendí algo más difícil: escribir para que una persona complete una tarea sin dudar.</p>
-        <p>Trabajo en la intersección entre las necesidades de las personas y los objetivos del negocio. Investigo antes de escribir, justifico cada decisión con un racional y construyo sistemas de contenido para que un producto hable con una sola voz en cada pantalla.</p>
+        <p>Soy {perfil.nombre}, UX Writer y Content Designer con más de 8 años de experiencia en productos digitales y marcas de Latinoamérica y Estados Unidos. Trabajo en la intersección entre el lenguaje, el comportamiento de las personas y los objetivos de negocio para construir experiencias claras, coherentes y medibles.</p>
+        <p>He diseñado contenido para Mercado Libre, Mercado Pago, DiDi, Itaú y Mercedes-Benz, entre otras marcas. Mis FAQ de métodos de verificación redujeron en 40 % los contactos a atención al cliente, y la estrategia de contenido que lideré para iMigrate, Salud Total y Virtual Screening contribuyó a ingresos conjuntos de 2,5 millones de dólares en su primer año.</p>
+        <p>Diseño y documento sistemas de contenido escalables: guías de voz y tono, patrones de microcopy, flujos conversacionales y criterios de accesibilidad. Colaboro con equipos de producto, diseño y desarrollo, tanto en design systems establecidos como en productos en etapa temprana. Vengo del copywriting, así que sé cuándo el contenido solo debe informar y cuándo también debe persuadir.</p>
+        <p class="sobre__firma">Creo en el lenguaje como interfaz: cada palabra puede facilitar una acción, reducir una fricción o generar confianza.</p>
       </div>
 
       <div class="habilidades">
@@ -54,6 +56,8 @@ const habilidades = [
   .sobre__titulo em { color: var(--acento); }
   .sobre__cuerpo { display: grid; gap: clamp(3rem, 8vw, 6rem); margin-top: clamp(3rem, 8vw, 6rem); }
   .sobre__texto p { font-size: clamp(1.125rem, 2vw, 1.3125rem); line-height: 1.6; margin: 0 0 1.5rem; max-width: 40ch; }
+  /* Principio personal: cierra la bio como firma, con la serif itálica de los acentos del sitio. */
+  .sobre__firma { font-family: var(--serif); font-style: italic; font-size: clamp(1.375rem, 2.6vw, 1.75rem) !important; line-height: 1.35 !important; color: var(--acento-texto); margin-top: 2.5rem !important; }
   .habilidades { display: grid; gap: 2.5rem; }
   .habilidades h2 { font-size: 0.8125rem; font-family: var(--sans); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--acento-texto); margin-bottom: 1rem; }
   .habilidades ul { list-style: none; margin: 0; padding: 0; }

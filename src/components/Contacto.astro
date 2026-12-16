@@ -1,6 +1,6 @@
 ---
 import { perfil, whatsappUrl as whatsapp } from '../config';
-const hayCanales = perfil.email || perfil.linkedin || whatsapp;
+const hayCanales = perfil.email || whatsapp;
 ---
 
 <div class="contacto">
@@ -12,7 +12,6 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp;
       <div class="canales">
         <p class="canales__titulo">¿Prefieres otro canal?</p>
         <ul>
-          {perfil.linkedin && <li><a href={perfil.linkedin} target="_blank" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>}
           {whatsapp && <li><a href={whatsapp} target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>}
           {perfil.email && (
             <li class="canales__correo">

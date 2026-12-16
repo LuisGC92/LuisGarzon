@@ -4,7 +4,6 @@ export const perfil = {
   rol: 'UX Writer & Content Designer',
   // Deja en blanco lo que no quieras mostrar; el enlace se oculta solo.
   email: '',
-  linkedin: '',
   // Número con indicativo del país, por ejemplo: '+57 300 000 0000'.
   whatsapp: '+57 316 829 01 86',
   // Clave de acceso de Web3Forms (web3forms.com). Sin ella, el formulario no envía.

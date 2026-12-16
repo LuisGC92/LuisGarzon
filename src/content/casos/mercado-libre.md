@@ -37,7 +37,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 <p>Las personas no entendían qué era cada método de verificación ni cómo configurarlo en su cuenta. No había contenido que se lo explicara, así que la única salida era contactar a CX y esperar, justo cuando querían proteger su cuenta.</p>
 </div>
 <div>
-<h3>Problema de UX</h3>
+<h3>Objetivo de UX</h3>
 <p>Lograr que las personas entendieran qué son los métodos de verificación y los configuraran por su cuenta, sin depender de CX.</p>
 </div>
 </div>

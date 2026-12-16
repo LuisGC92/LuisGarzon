@@ -58,7 +58,7 @@ Organicé el contenido en tres niveles para que cada persona llegara a su respue
 <img src="/casos/mercado-libre/metodo.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="786" height="1704">
 <img src="/casos/mercado-libre/pregunta.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="786" height="1704">
 </div>
-<figcaption><strong>Tres niveles:</strong> índice, método y pregunta. Escribí los seis métodos de verificación; los demás artículos del índice se agregaron después.</figcaption>
+<figcaption><strong>Tres niveles:</strong> índice, método y pregunta. Escribí los seis métodos de verificación; los demás artículos del índice son de otras personas del equipo.</figcaption>
 </figure>
 
 ### Redactar

@@ -36,6 +36,10 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 <h3>Problema de usuario</h3>
 <p>Las personas no entendían cómo configurar los métodos de verificación en su cuenta ni en qué se diferenciaba cada uno. Sin una respuesta a mano, la única salida era contactar a soporte y esperar, justo cuando querían proteger su cuenta.</p>
 </div>
+<div>
+<h3>Problema de UX</h3>
+<p>Lograr que las personas entendieran qué son los métodos de verificación y los configuraran por su cuenta, sin depender de atención al cliente.</p>
+</div>
 </div>
 
 <p class="eyebrow">02 — El proceso</p>

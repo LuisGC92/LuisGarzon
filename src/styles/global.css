@@ -217,4 +217,6 @@ a:hover .flecha { transform: translate(3px, -3px); }
   .js .galeria[data-reveal].visible, .js .personas[data-reveal].visible { transform: translateX(-50%); }
   .personas { grid-template-columns: repeat(3, 1fr); }
   .problemas { grid-template-columns: 1fr 1fr; }
+  /* Un tercer bloque (p. ej., «Problema de UX») ocupa todo el ancho como síntesis. */
+  .problemas > div:nth-child(3):last-child { grid-column: 1 / -1; }
 }

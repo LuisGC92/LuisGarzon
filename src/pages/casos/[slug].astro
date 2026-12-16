@@ -100,12 +100,15 @@ const ficha = [
       if (!e.isIntersecting) return;
       io.unobserve(e.target);
       const el = e.target as HTMLElement;
-      const final = Number(el.dataset.contar);
-      if (reducir || !Number.isFinite(final)) return;
+      // Admite prefijos y sufijos, como «40 %» o «+3».
+      const m = (el.dataset.contar || '').match(/^(\D*)(\d+)(.*)$/);
+      if (reducir || !m) return;
+      const [, antes, num, despues] = m;
+      const final = Number(num);
       const inicio = performance.now();
       const paso = (t: number) => {
         const p = Math.min((t - inicio) / 1200, 1);
-        el.textContent = String(Math.round(final * (1 - Math.pow(1 - p, 3))));
+        el.textContent = antes + Math.round(final * (1 - Math.pow(1 - p, 3))) + despues;
         if (p < 1) requestAnimationFrame(paso);
       };
       requestAnimationFrame(paso);

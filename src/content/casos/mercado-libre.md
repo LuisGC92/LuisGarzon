@@ -1,0 +1,88 @@
+---
+titulo: Mercado Libre y Mercado Pago
+anio: 2024
+orden: 2
+resumen: Crear desde cero las preguntas frecuentes de los métodos de verificación para que las personas pudieran proteger su cuenta y su dinero sin tener que llamar a atención al cliente.
+etiquetas: [Contenido de ayuda, Seguridad, Localización]
+portada: /casos/mercado-libre/indice.png
+portadaAlt: Centro de ayuda de Mercado Libre con el índice «Métodos de verificación» y un artículo por cada método.
+rol: UX Writing
+alcance: FAQ de métodos de verificación en dos pasos (2FA), de la investigación a la publicación
+equipo: Trabajo individual, con revisión del Project Leader y adaptación al portugués del equipo de Adaptaciones
+sitio:
+  texto: Centro de ayuda de Mercado Libre
+  url: https://www.mercadolibre.com.co/ayuda/33218
+resultadosTitulo: La claridad como *capa de seguridad*
+resultados:
+  - valor: "40 %"
+    texto: Menos contactos a atención al cliente relacionados con la verificación en dos pasos.
+  - valor: "6"
+    texto: Métodos de verificación con FAQ escritas desde cero, de reconocimiento facial a contraseña.
+  - valor: "2"
+    texto: Idiomas a partir de una sola base en español, adaptada al portugués y aún en producción en la región.
+aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende cómo activar la verificación en dos pasos, no la activa; un buen contenido de ayuda no solo resuelve dudas, también reduce el riesgo.
+---
+
+<p class="eyebrow">01 — El contexto</p>
+
+## Una capa de seguridad que nadie podía activar sin ayuda
+
+<div class="problemas">
+<div>
+<h3>Problema de negocio</h3>
+<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de cuentas, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos era la principal defensa, pero no había contenido que explicara cómo usarla, así que cada duda terminaba en una llamada a atención al cliente.</p>
+</div>
+<div>
+<h3>Problema de usuario</h3>
+<p>Las personas no entendían cómo configurar los métodos de verificación en su cuenta ni en qué se diferenciaba cada uno. Sin una respuesta a mano, la única salida era contactar a soporte y esperar, justo cuando querían proteger su cuenta.</p>
+</div>
+</div>
+
+<p class="eyebrow">02 — El proceso</p>
+
+## Cuatro pasos para convertir llamadas a soporte en respuestas a mano
+
+### Investigar
+
+Me reuní con un líder del área de atención al cliente (CX), que me compartió las preguntas sobre verificación en dos pasos que más se repetían en sus canales. Esas preguntas reales definieron qué había que escribir y en qué orden.
+
+> **Hallazgo:** las dudas se repetían y ya tenían respuesta. El problema no era técnico, era de contenido: la información existía, pero solo la tenía CX.
+
+### Estructurar
+
+Organicé el contenido en tres niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario: «¿Cómo activo…?», «¿Cómo uso…?», «¿Qué hago si no funciona?».
+
+<figure class="galeria">
+<div class="galeria__items">
+<img src="/casos/mercado-libre/indice.png" alt="Índice «Métodos de verificación» del centro de ayuda, con un artículo por método." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/metodo.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/pregunta.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="786" height="1704">
+</div>
+<figcaption><strong>Tres niveles:</strong> índice, método y pregunta. Escribí los seis métodos de verificación; los demás artículos del índice se agregaron después.</figcaption>
+</figure>
+
+### Redactar
+
+Escribí cada FAQ corta y simple, con el manual de voz y tono de Mercado Libre como base. Cuatro decisiones se repiten en todas:
+
+- **La respuesta va primero.** Cada artículo abre con lo que hace el método o con la acción, sin introducciones.
+- **Una ruta de navegación idéntica en todos los métodos:** «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para los seis.
+- **Pasos numerados solo cuando hay una secuencia,** y separados por contexto cuando cambia el dispositivo, como en el código QR.
+- **Un enlace que lleva directo a activar el método,** para que la persona pase de leer a protegerse sin buscar nada más.
+
+<figure class="galeria">
+<div class="galeria__items">
+<img src="/casos/mercado-libre/authenticator.png" alt="Artículo «¿Cómo activo Google Authenticator como método de verificación?» con un enlace directo para activarlo y cinco pasos numerados." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/telefono.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/email.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="786" height="1704">
+</div>
+<figcaption>Cada método explica cómo se activa y cómo se usa, y cierra con una advertencia contra estafas: «nunca te pediremos que nos compartas los códigos».</figcaption>
+</figure>
+
+> El contenido de ayuda también previene fraudes. Decir en voz alta qué nunca va a pedir la marca le enseña al usuario a reconocer una estafa antes de caer en ella.
+
+### Escalar
+
+Escribí una sola base en español, localizada para cada país, que se desplegó en Mercado Libre y Mercado Pago de México a Argentina. El equipo de Adaptaciones tomó esa misma base para llevarla al portugués de Brasil.
+
+Hoy las FAQ siguen en producción en la región, incluidas Argentina y Brasil: un contenido que se sostiene sin reescribirse es un contenido que escala.

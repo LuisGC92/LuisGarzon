@@ -7,7 +7,7 @@ etiquetas: [Contenido de ayuda, Seguridad, Localización]
 portada: /casos/mercado-libre/indice.png
 portadaAlt: Centro de ayuda de Mercado Libre con el índice «Métodos de verificación» y un artículo por cada método.
 rol: UX Writing
-alcance: FAQ de métodos de verificación en dos pasos (2FA), de la investigación a la publicación
+alcance: FAQ de métodos de verificación, de la investigación a la publicación
 equipo: Trabajo individual, en coordinación con otra UX Writer, con revisión del Project Leader y adaptación al portugués del equipo de Adaptaciones
 sitio:
   texto: Centro de ayuda de Mercado Libre
@@ -15,12 +15,12 @@ sitio:
 resultadosTitulo: La claridad como *capa de seguridad*
 resultados:
   - valor: "40 %"
-    texto: Menos contactos a atención al cliente (CX) relacionados con la verificación en dos pasos.
+    texto: Menos contactos a atención al cliente (CX) relacionados con los métodos de verificación.
   - valor: "6"
     texto: Métodos de verificación con FAQ escritas desde cero, de reconocimiento facial a contraseña.
   - valor: "2"
     texto: Idiomas a partir de una sola base en español, adaptada al portugués y aún en producción en la región.
-aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende cómo activar la verificación en dos pasos, no la activa; un buen contenido de ayuda no solo resuelve dudas, también reduce el riesgo.
+aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende cómo activar los métodos de verificación, no los activa; un buen contenido de ayuda no solo resuelve dudas, también reduce el riesgo.
 ---
 
 <p class="eyebrow">01 — El contexto</p>
@@ -30,7 +30,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 <div class="problemas">
 <div>
 <h3>Problema de negocio</h3>
-<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de personas en Latinoamérica, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos (2FA) era la principal defensa, pero cada duda sobre cómo activarla terminaba en un contacto a atención al cliente (CX), lo que aumentaba su carga operativa.</p>
+<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de personas en Latinoamérica, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. Los métodos de verificación eran la principal defensa, pero cada duda sobre cómo activarlos terminaba en un contacto a atención al cliente (CX), lo que aumentaba su carga operativa.</p>
 </div>
 <div>
 <h3>Problema de usuario</h3>
@@ -48,7 +48,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 
 ### Investigar
 
-Me reuní con un líder de CX, que me compartió las preguntas sobre 2FA que más se repetían en sus canales. Esas preguntas reales definieron qué había que escribir.
+Me reuní con un líder de CX, que me compartió las preguntas sobre métodos de verificación que más se repetían en sus canales. Esas preguntas reales definieron qué había que escribir.
 
 > **Hallazgo:** las dudas se repetían y ya tenían respuesta. El problema no era técnico, era de contenido: la información existía, pero solo la tenía CX.
 

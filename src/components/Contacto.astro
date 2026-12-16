@@ -1,16 +1,12 @@
 ---
-import { perfil } from '../config';
-
-const waTexto = 'Hola, Luis. Vi tu portafolio y me gustaría hablar contigo sobre una oportunidad.';
-const whatsapp = perfil.whatsapp
-  ? `https://wa.me/${perfil.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(waTexto)}`
-  : '';
+import { perfil, whatsappUrl as whatsapp } from '../config';
 const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 ---
 
 <div class="contacto">
   <div class="contacto__intro">
-    <p class="contacto__bajada">Cuéntame qué necesitas: una vacante, un proyecto o una revisión de contenido. Te respondo en menos de 48 horas.</p>
+    <slot />
+    <p class="contacto__bajada">Cuéntame qué necesitas: una vacante, un proyecto o una revisión de contenido. Te respondo en menos de 24 horas.</p>
 
     {hayCanales && (
       <div class="canales">
@@ -36,15 +32,15 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
     <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
     <div class="campo">
-      <label for="c-nombre">Nombre</label>
+      <label for="c-nombre">Nombres y apellidos</label>
       <input id="c-nombre" name="name" type="text" autocomplete="name" required aria-describedby="c-nombre-error" />
-      <p class="campo__error" id="c-nombre-error" data-vacio="Escribe tu nombre."></p>
+      <p class="campo__error" id="c-nombre-error" data-vacio="Escribe tus nombres y apellidos."></p>
     </div>
 
     <div class="campo">
-      <label for="c-correo">Correo</label>
+      <label for="c-correo">Email</label>
       <input id="c-correo" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="c-correo-error" />
-      <p class="campo__error" id="c-correo-error" data-vacio="Escribe tu correo." data-invalido="Revisa el correo. Debe tener este formato: nombre@empresa.com"></p>
+      <p class="campo__error" id="c-correo-error" data-vacio="Escribe tu email." data-invalido="Revisa el email. Debe tener este formato: nombre@empresa.com"></p>
     </div>
 
     <div class="campo">
@@ -67,7 +63,7 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 <script>
   const ESTADOS = {
     enviando: 'Enviando…',
-    exito: 'Recibí tu mensaje. Te respondo en menos de 48 horas.',
+    exito: 'Recibí tu mensaje. Te respondo en menos de 24 horas.',
     error: 'No se pudo enviar el mensaje. Revisa tu conexión e inténtalo de nuevo.',
   };
 
@@ -147,7 +143,11 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 
 <style>
   .contacto { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
-  @media (min-width: 52rem) { .contacto { grid-template-columns: 1fr 1.25fr; align-items: start; } }
+  @media (min-width: 52rem) {
+    .contacto { grid-template-columns: 1fr 1fr; align-items: start; column-gap: clamp(3rem, 7vw, 6rem); }
+    /* El formulario arranca a la altura del titular (que está en la columna izquierda). */
+    .form { margin-top: 0.6rem; }
+  }
 
   .contacto__bajada { margin: 0; max-width: 34ch; color: var(--texto-suave); font-size: 1.125rem; }
 

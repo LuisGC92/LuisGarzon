@@ -1,5 +1,5 @@
 ---
-titulo: Mercado Libre y Mercado Pago
+titulo: "Mercado Libre & Mercado Pago"
 anio: 2024
 orden: 2
 resumen: FAQ de métodos de verificación, creadas desde cero para que las personas pudieran proteger su cuenta y su dinero sin tener que llamar a atención al cliente.

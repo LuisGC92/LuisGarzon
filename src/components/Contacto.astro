@@ -45,7 +45,7 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 
     <div class="campo">
       <label for="c-mensaje">¿En qué puedo ayudarte?</label>
-      <textarea id="c-mensaje" name="message" rows="5" required aria-describedby="c-mensaje-error"></textarea>
+      <textarea id="c-mensaje" name="message" rows="5" placeholder="Por ejemplo: tengo una vacante de UX Writer y me gustaría conocer tu experiencia." required aria-describedby="c-mensaje-error"></textarea>
       <p class="campo__error" id="c-mensaje-error" data-vacio="Cuéntame en qué puedo ayudarte."></p>
     </div>
 
@@ -143,13 +143,20 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
 
 <style>
   .contacto { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
+  /* En móvil, la acción principal (el formulario) va antes que los otros canales. */
+  @media (max-width: 51.99rem) {
+    .contacto { display: flex; flex-direction: column; gap: 0; }
+    .contacto__intro { display: contents; }
+    .form { margin-top: 2.5rem; }
+    .canales { order: 1; margin-top: 3rem; }
+  }
   @media (min-width: 52rem) {
     .contacto { grid-template-columns: 1fr 1fr; align-items: start; column-gap: clamp(3rem, 7vw, 6rem); }
     /* El formulario arranca a la altura del titular (que está en la columna izquierda). */
     .form { margin-top: 0.6rem; }
   }
 
-  .contacto__bajada { margin: 0; max-width: 34ch; color: var(--texto-suave); font-size: 1.125rem; }
+  .contacto__bajada { margin: 0; max-width: 40ch; text-wrap: pretty; color: var(--texto-suave); font-size: 1.125rem; }
 
   .canales { margin-top: 2.5rem; }
   .canales__titulo { margin: 0 0 0.75rem; font-size: 0.875rem; font-weight: 550; }
@@ -175,6 +182,7 @@ const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
     transition: border-color 0.3s, box-shadow 0.3s;
   }
   .campo textarea { resize: vertical; min-height: 8.5rem; }
+  .campo ::placeholder { color: var(--texto-suave); opacity: 1; }
   .campo input:hover, .campo textarea:hover { border-color: var(--texto-suave); }
   .campo input:focus-visible, .campo textarea:focus-visible {
     outline: none; border-color: var(--texto); box-shadow: 0 0 0 3px var(--acento-suave);

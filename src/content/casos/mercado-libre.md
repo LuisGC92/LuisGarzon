@@ -44,7 +44,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 
 <p class="eyebrow">02 — El proceso</p>
 
-## Cuatro pasos para convertir contactos a CX en respuestas a mano
+## Cinco pasos para convertir contactos a CX en respuestas a mano
 
 ### Investigar
 
@@ -73,7 +73,7 @@ Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con l
 
 - **Consistente** *(heurística 4: consistencia y estándares)*. Los seis métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para todos.
 - **Conciso** *(heurística 8: diseño estético y minimalista)*. Cada artículo abre con la respuesta, sin introducciones, y solo usa pasos numerados cuando hay una secuencia que seguir.
-- **Preciso** *(heurística 2: relación con el mundo real)*. Los pasos nombran los botones tal como aparecen en pantalla, como «Modificar» o «Continuar», y se separan por dispositivo cuando el proceso cambia, como en el código QR.
+- **Preciso** *(heurística 2: relación con el mundo real)*. Los pasos nombran cada botón tal como aparece en pantalla, como «Modificar» o «Continuar», e indican cuándo el proceso cambia entre la computadora y el teléfono, como en el código QR.
 - **Autoexplicativo** *(heurística 6: reconocer antes que recordar)*. Los artículos incluyen un enlace que lleva directo a activar el método, para que la persona pase de leer a protegerse sin buscar nada más.
 - **Escalable**. Un mismo patrón para los seis métodos, fácil de mantener y de adaptar a cada país y a otro idioma.
 
@@ -93,3 +93,7 @@ Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con l
 Escribí una base en español, que localicé para cada país y que se desplegó en Mercado Libre y Mercado Pago de México a Argentina. El equipo de Adaptaciones tomó esa misma base para llevarla al portugués de Brasil.
 
 Hoy las FAQ siguen en producción en la región, incluidas Argentina y Brasil.
+
+### Medir
+
+Cada FAQ cierra con la pregunta «¿Te fue útil?». Ese voto de los usuarios permite medir, artículo por artículo, si el contenido resuelve la duda y detectar cuál hay que iterar con datos reales, no con suposiciones.

@@ -30,7 +30,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 <div class="problemas">
 <div>
 <h3>Problema de negocio</h3>
-<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de cuentas, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos (2FA) era la principal defensa, pero cada duda sobre cómo activarla terminaba en un contacto a atención al cliente (CX), lo que aumentaba su carga operativa.</p>
+<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de personas en Latinoamérica, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos (2FA) era la principal defensa, pero cada duda sobre cómo activarla terminaba en un contacto a atención al cliente (CX), lo que aumentaba su carga operativa.</p>
 </div>
 <div>
 <h3>Problema de usuario</h3>

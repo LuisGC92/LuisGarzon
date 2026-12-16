@@ -6,6 +6,10 @@ export const perfil = {
   email: '',
   linkedin: '',
   cv: '',
+  // Número con indicativo del país, por ejemplo: '+57 300 000 0000'.
+  whatsapp: '',
+  // Clave de acceso de Web3Forms (web3forms.com). Sin ella, el formulario no envía.
+  web3forms: '',
 };
 
 /** Construye una ruta interna respetando la `base` del sitio. */

@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { perfil, url } from '../config';
+import Contacto from '../components/Contacto.astro';
 
 interface Props {
   titulo?: string;
@@ -20,7 +21,6 @@ const nav = [
   { texto: 'Casos', href: url('/#casos') },
   { texto: 'Conóceme', href: url('/sobre-mi'), activo: ruta.startsWith('/sobre-mi') },
 ];
-const contacto = perfil.email ? `mailto:${perfil.email}` : perfil.linkedin;
 const anio = new Date().getFullYear();
 ---
 
@@ -59,7 +59,7 @@ const anio = new Date().getFullYear();
             {nav.map((n) => (
               <li><a href={n.href} aria-current={n.activo ? 'page' : undefined}>{n.texto}</a></li>
             ))}
-            {contacto && <li><a href={contacto} class="nav__contacto">Contacto</a></li>}
+            <li><a href="#contacto" class="nav__contacto">Contacto</a></li>
           </ul>
         </nav>
         <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">
@@ -72,20 +72,10 @@ const anio = new Date().getFullYear();
       <slot />
     </main>
 
-    <footer class="pie">
+    <footer class="pie" id="contacto">
       <div class="contenedor">
         <p class="pie__cta" data-reveal>¿Hablamos de <em class="serif">palabras</em> que funcionan?</p>
-        <div class="pie__fila">
-          {contacto ? (
-            <a class="boton" href={contacto}>Escríbeme <span class="flecha">↗</span></a>
-          ) : (
-            <span></span>
-          )}
-          <ul class="pie__enlaces">
-            {perfil.linkedin && <li><a href={perfil.linkedin} rel="me noopener" target="_blank">LinkedIn ↗</a></li>}
-            {perfil.cv && <li><a href={perfil.cv} target="_blank" rel="noopener">CV ↗</a></li>}
-          </ul>
-        </div>
+        <Contacto />
         <p class="pie__legal">© {anio} {perfil.nombre}. Todos los derechos reservados.</p>
       </div>
     </footer>
@@ -172,9 +162,5 @@ const anio = new Date().getFullYear();
 
   .pie { margin-top: clamp(6rem, 14vw, 10rem); padding-block: clamp(4rem, 8vw, 6rem) 2rem; border-top: 1px solid var(--borde); }
   .pie__cta { font-family: var(--display); font-weight: 600; letter-spacing: -0.04em; line-height: 1; font-size: clamp(2.5rem, 8vw, 6rem); margin: 0 0 2.5rem; max-width: 14ch; }
-  .pie__fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
-  .pie__enlaces { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
-  .pie__enlaces a { color: var(--texto-suave); transition: color 0.3s; }
-  .pie__enlaces a:hover { color: var(--acento-texto); }
   .pie__legal { margin: 4rem 0 0; font-size: 0.8125rem; color: var(--texto-suave); }
 </style>

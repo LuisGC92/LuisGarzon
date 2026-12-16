@@ -14,6 +14,8 @@
   --acento-texto: #d93a0b;
   --acento-suave: #ffe9e0;
   --sobre-acento: #ffffff;
+  --error: #c4291c;
+  --exito: #1f7a45;
 
   --display: 'Inter Tight Variable', 'Inter Variable', system-ui, sans-serif;
   --sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
@@ -39,6 +41,8 @@
     --acento-texto: #ff8a64;
     --acento-suave: #2d1710;
     --sobre-acento: #0c0c0b;
+    --error: #ff7b6e;
+    --exito: #5fd394;
     color-scheme: dark;
   }
 }
@@ -53,6 +57,8 @@
   --acento-texto: #ff8a64;
   --acento-suave: #2d1710;
   --sobre-acento: #0c0c0b;
+  --error: #ff7b6e;
+  --exito: #5fd394;
   color-scheme: dark;
 }
 

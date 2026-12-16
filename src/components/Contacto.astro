@@ -1,0 +1,194 @@
+---
+import { perfil } from '../config';
+
+const waTexto = 'Hola, Luis. Vi tu portafolio y me gustaría hablar contigo sobre una oportunidad.';
+const whatsapp = perfil.whatsapp
+  ? `https://wa.me/${perfil.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(waTexto)}`
+  : '';
+const hayCanales = perfil.email || perfil.linkedin || whatsapp || perfil.cv;
+---
+
+<div class="contacto">
+  <div class="contacto__intro">
+    <p class="contacto__bajada">Cuéntame qué necesitas: una vacante, un proyecto o una revisión de contenido. Te respondo en menos de 48 horas.</p>
+
+    {hayCanales && (
+      <div class="canales">
+        <p class="canales__titulo">¿Prefieres otro canal?</p>
+        <ul>
+          {perfil.linkedin && <li><a href={perfil.linkedin} target="_blank" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>}
+          {whatsapp && <li><a href={whatsapp} target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>}
+          {perfil.email && (
+            <li class="canales__correo">
+              <a href={`mailto:${perfil.email}`}>{perfil.email}</a>
+              <button type="button" class="copiar" data-copiar={perfil.email}>Copiar</button>
+            </li>
+          )}
+          {perfil.cv && <li><a href={perfil.cv} target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a></li>}
+        </ul>
+      </div>
+    )}
+  </div>
+
+  <form class="form" novalidate data-clave={perfil.web3forms}>
+    <input type="hidden" name="subject" value="Nuevo mensaje desde tu portafolio" />
+    <input type="hidden" name="from_name" value="Portafolio" />
+    <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+    <div class="campo">
+      <label for="c-nombre">Nombre</label>
+      <input id="c-nombre" name="name" type="text" autocomplete="name" required aria-describedby="c-nombre-error" />
+      <p class="campo__error" id="c-nombre-error" data-vacio="Escribe tu nombre."></p>
+    </div>
+
+    <div class="campo">
+      <label for="c-correo">Correo</label>
+      <input id="c-correo" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="c-correo-error" />
+      <p class="campo__error" id="c-correo-error" data-vacio="Escribe tu correo." data-invalido="Revisa el correo. Debe tener este formato: nombre@empresa.com"></p>
+    </div>
+
+    <div class="campo">
+      <label for="c-mensaje">¿En qué puedo ayudarte?</label>
+      <textarea id="c-mensaje" name="message" rows="5" required aria-describedby="c-mensaje-error"></textarea>
+      <p class="campo__error" id="c-mensaje-error" data-vacio="Cuéntame en qué puedo ayudarte."></p>
+    </div>
+
+    <div class="form__pie">
+      <button class="boton form__enviar" type="submit">
+        <span class="form__texto">Enviar mensaje</span> <span class="flecha" aria-hidden="true">→</span>
+      </button>
+      <p class="form__nota">Solo uso tus datos para responderte.</p>
+    </div>
+
+    <p class="form__estado" role="status" aria-live="polite"></p>
+  </form>
+</div>
+
+<script>
+  const ESTADOS = {
+    enviando: 'Enviando…',
+    exito: 'Recibí tu mensaje. Te respondo en menos de 48 horas.',
+    error: 'No se pudo enviar el mensaje. Revisa tu conexión e inténtalo de nuevo.',
+  };
+
+  document.querySelectorAll<HTMLFormElement>('.form').forEach((form) => {
+    const campos = [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input[required], textarea[required]')];
+    const estado = form.querySelector<HTMLElement>('.form__estado')!;
+    const boton = form.querySelector<HTMLButtonElement>('.form__enviar')!;
+    const textoBoton = form.querySelector<HTMLElement>('.form__texto')!;
+    let intentado = false;
+
+    const validar = (c: HTMLInputElement | HTMLTextAreaElement) => {
+      const error = document.getElementById(c.getAttribute('aria-describedby')!)!;
+      const valor = c.value.trim();
+      let msg = '';
+      if (!valor) msg = error.dataset.vacio!;
+      else if (c.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(valor)) msg = error.dataset.invalido!;
+      error.textContent = msg;
+      if (msg) c.setAttribute('aria-invalid', 'true');
+      else c.removeAttribute('aria-invalid');
+      return !msg;
+    };
+
+    // Valida al salir del campo solo después del primer intento: no regaña mientras escribes.
+    campos.forEach((c) => {
+      c.addEventListener('blur', () => intentado && validar(c));
+      c.addEventListener('input', () => c.hasAttribute('aria-invalid') && validar(c));
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      intentado = true;
+      const invalidos = campos.filter((c) => !validar(c));
+      if (invalidos.length) { invalidos[0].focus(); return; }
+
+      const clave = form.dataset.clave;
+      form.classList.remove('form--exito', 'form--error');
+      boton.disabled = true;
+      textoBoton.textContent = ESTADOS.enviando;
+      estado.textContent = '';
+
+      try {
+        if (!clave) throw new Error('Falta la clave de Web3Forms en src/config.ts');
+        const datos = Object.fromEntries(new FormData(form));
+        const r = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ ...datos, access_key: clave }),
+        });
+        const j = await r.json();
+        if (!j.success) throw new Error(j.message);
+        form.reset();
+        intentado = false;
+        form.classList.add('form--exito');
+        estado.textContent = ESTADOS.exito;
+      } catch (err) {
+        console.warn(err);
+        form.classList.add('form--error');
+        estado.textContent = ESTADOS.error;
+      } finally {
+        boton.disabled = false;
+        textoBoton.textContent = 'Enviar mensaje';
+      }
+    });
+  });
+
+  // Copiar correo con confirmación breve.
+  document.querySelectorAll<HTMLButtonElement>('.copiar').forEach((b) => {
+    b.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copiar!);
+        b.textContent = 'Copiado';
+        setTimeout(() => (b.textContent = 'Copiar'), 2000);
+      } catch {}
+    });
+  });
+</script>
+
+<style>
+  .contacto { display: grid; gap: clamp(2.5rem, 6vw, 4rem); }
+  @media (min-width: 52rem) { .contacto { grid-template-columns: 1fr 1.25fr; align-items: start; } }
+
+  .contacto__bajada { margin: 0; max-width: 34ch; color: var(--texto-suave); font-size: 1.125rem; }
+
+  .canales { margin-top: 2.5rem; }
+  .canales__titulo { margin: 0 0 0.75rem; font-size: 0.875rem; font-weight: 550; }
+  .canales ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+  .canales a { color: var(--texto-suave); transition: color 0.3s; }
+  .canales a:hover { color: var(--acento-texto); }
+  .canales__correo { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+  .copiar {
+    font: inherit; font-size: 0.8125rem; color: var(--texto); cursor: pointer;
+    padding: 0.2rem 0.7rem; border-radius: 999px; border: 1px solid var(--borde); background: transparent;
+    transition: border-color 0.3s;
+  }
+  .copiar:hover { border-color: var(--texto); }
+
+  .form { display: grid; gap: 1.25rem; }
+  .trampa { position: absolute; left: -9999px; }
+  .campo { display: grid; gap: 0.45rem; }
+  .campo label { font-size: 0.875rem; font-weight: 550; }
+  .campo input, .campo textarea {
+    width: 100%; font: inherit; color: var(--texto);
+    padding: 0.85rem 1rem; border-radius: 14px;
+    background: var(--tarjeta); border: 1px solid var(--borde);
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  .campo textarea { resize: vertical; min-height: 8.5rem; }
+  .campo input:hover, .campo textarea:hover { border-color: var(--texto-suave); }
+  .campo input:focus-visible, .campo textarea:focus-visible {
+    outline: none; border-color: var(--texto); box-shadow: 0 0 0 3px var(--acento-suave);
+  }
+  .campo [aria-invalid='true'] { border-color: var(--error); }
+  .campo__error { margin: 0; font-size: 0.875rem; color: var(--error); }
+  .campo__error:empty { display: none; }
+
+  .form__pie { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 0.25rem; }
+  .form__enviar { border: 0; cursor: pointer; font-family: inherit; }
+  .form__enviar:disabled { cursor: progress; opacity: 0.7; }
+  .form__nota { margin: 0; font-size: 0.8125rem; color: var(--texto-suave); }
+  .form__estado { margin: 0; font-weight: 550; }
+  .form__estado:empty { display: none; }
+  .form--exito .form__estado { color: var(--exito); }
+  .form--error .form__estado { color: var(--error); }
+</style>

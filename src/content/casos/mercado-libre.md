@@ -60,9 +60,9 @@ El índice ya tenía un artículo, «¿Para qué sirven los métodos de verifica
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/mercado-libre/indice.png" alt="Índice «Métodos de verificación» del centro de ayuda, con los artículos de cada método." loading="lazy" width="786" height="1704">
-<img src="/casos/mercado-libre/metodo.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="786" height="1704">
-<img src="/casos/mercado-libre/pregunta.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/indice.png" alt="Índice «Métodos de verificación» del centro de ayuda, con los artículos de cada método." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/metodo.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/pregunta.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="760" height="1585">
 </div>
 <figcaption><strong>Tres niveles:</strong> índice, método y pregunta. Escribí los seis métodos de verificación; los demás artículos del índice son de otras personas del equipo.</figcaption>
 </figure>
@@ -79,9 +79,9 @@ Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con l
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/mercado-libre/authenticator.png" alt="Artículo «¿Cómo activo Google Authenticator como método de verificación?» con un enlace directo para activarlo y cinco pasos numerados." loading="lazy" width="786" height="1704">
-<img src="/casos/mercado-libre/telefono.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="786" height="1704">
-<img src="/casos/mercado-libre/email.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/authenticator.png" alt="Artículo «¿Cómo activo Google Authenticator como método de verificación?» con un enlace directo para activarlo y cinco pasos numerados." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/telefono.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/email.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="760" height="1585">
 </div>
 <figcaption>Cada método explica cómo se activa y cómo se usa. Los que funcionan con códigos cierran con una advertencia contra estafas: «nunca te pediremos que nos compartas los códigos».</figcaption>
 </figure>

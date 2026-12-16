@@ -63,12 +63,13 @@ Organicé el contenido en tres niveles para que cada persona llegara a su respue
 
 ### Redactar
 
-Escribí cada FAQ corta y simple, con el manual de voz y tono de Mercado Libre como base. Cuatro decisiones se repiten en todas:
+Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con las heurísticas de Nielsen como criterio de revisión. Cinco principios guiaron todas las decisiones:
 
-- **La respuesta va primero.** Cada artículo abre con lo que hace el método o con la acción, sin introducciones.
-- **Una ruta de navegación idéntica en todos los métodos:** «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para los seis.
-- **Pasos numerados solo cuando hay una secuencia,** y separados por contexto cuando cambia el dispositivo, como en el código QR.
-- **Un enlace que lleva directo a activar el método,** para que la persona pase de leer a protegerse sin buscar nada más.
+- **Consistente** *(heurística 4: consistencia y estándares)*. Los seis métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para todos.
+- **Conciso** *(heurística 8: diseño estético y minimalista)*. Cada artículo abre con la respuesta, sin introducciones, y solo usa pasos numerados cuando hay una secuencia que seguir.
+- **Preciso** *(heurística 2: relación con el mundo real)*. Los pasos nombran los botones tal como aparecen en pantalla, como «Modificar» o «Continuar», y se separan por dispositivo cuando el proceso cambia, como en el código QR.
+- **Autoexplicativo** *(heurística 6: reconocer antes que recordar)*. Los artículos incluyen un enlace que lleva directo a activar el método, para que la persona pase de leer a protegerse sin buscar nada más.
+- **Escalable**. Un mismo patrón para los seis métodos, fácil de mantener y de adaptar a cada país y a otro idioma.
 
 <figure class="galeria">
 <div class="galeria__items">

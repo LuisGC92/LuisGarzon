@@ -15,7 +15,7 @@ sitio:
 resultadosTitulo: La claridad como *capa de seguridad*
 resultados:
   - valor: "40 %"
-    texto: Menos contactos a atención al cliente relacionados con la verificación en dos pasos.
+    texto: Menos contactos a atención al cliente (CX) relacionados con la verificación en dos pasos.
   - valor: "6"
     texto: Métodos de verificación con FAQ escritas desde cero, de reconocimiento facial a contraseña.
   - valor: "2"
@@ -25,30 +25,30 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 
 <p class="eyebrow">01 — El contexto</p>
 
-## Una capa de seguridad que nadie podía activar sin ayuda
+## Una capa de seguridad que las personas no sabían activar
 
 <div class="problemas">
 <div>
 <h3>Problema de negocio</h3>
-<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de cuentas, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos era la principal defensa, pero no había contenido que explicara cómo usarla, así que cada duda terminaba en una llamada a atención al cliente.</p>
+<p>Mercado Libre y Mercado Pago manejan el dinero y los datos personales de millones de cuentas, y los estafadores aprovechaban cualquier vulnerabilidad para robarlos. La verificación en dos pasos (2FA) era la principal defensa, pero cada duda sobre cómo activarla terminaba en un contacto a atención al cliente (CX), lo que aumentaba su carga operativa.</p>
 </div>
 <div>
 <h3>Problema de usuario</h3>
-<p>Las personas no entendían cómo configurar los métodos de verificación en su cuenta ni en qué se diferenciaba cada uno. Sin una respuesta a mano, la única salida era contactar a soporte y esperar, justo cuando querían proteger su cuenta.</p>
+<p>Las personas no entendían qué era cada método de verificación ni cómo configurarlo en su cuenta. No había contenido que se lo explicara, así que la única salida era contactar a CX y esperar, justo cuando querían proteger su cuenta.</p>
 </div>
 <div>
 <h3>Problema de UX</h3>
-<p>Lograr que las personas entendieran qué son los métodos de verificación y los configuraran por su cuenta, sin depender de atención al cliente.</p>
+<p>Lograr que las personas entendieran qué son los métodos de verificación y los configuraran por su cuenta, sin depender de CX.</p>
 </div>
 </div>
 
 <p class="eyebrow">02 — El proceso</p>
 
-## Cuatro pasos para convertir llamadas a soporte en respuestas a mano
+## Cuatro pasos para convertir contactos a CX en respuestas a mano
 
 ### Investigar
 
-Me reuní con un líder del área de atención al cliente (CX), que me compartió las preguntas sobre verificación en dos pasos que más se repetían en sus canales. Esas preguntas reales definieron qué había que escribir y en qué orden.
+Me reuní con un líder de CX, que me compartió las preguntas sobre 2FA que más se repetían en sus canales. Esas preguntas reales definieron qué había que escribir.
 
 > **Hallazgo:** las dudas se repetían y ya tenían respuesta. El problema no era técnico, era de contenido: la información existía, pero solo la tenía CX.
 
@@ -60,7 +60,7 @@ El índice ya tenía un artículo, «¿Para qué sirven los métodos de verifica
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/mercado-libre/indice.png" alt="Índice «Métodos de verificación» del centro de ayuda, con un artículo por método." loading="lazy" width="786" height="1704">
+<img src="/casos/mercado-libre/indice.png" alt="Índice «Métodos de verificación» del centro de ayuda, con los artículos de cada método." loading="lazy" width="786" height="1704">
 <img src="/casos/mercado-libre/metodo.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="786" height="1704">
 <img src="/casos/mercado-libre/pregunta.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="786" height="1704">
 </div>
@@ -83,13 +83,13 @@ Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con l
 <img src="/casos/mercado-libre/telefono.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="786" height="1704">
 <img src="/casos/mercado-libre/email.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="786" height="1704">
 </div>
-<figcaption>Cada método explica cómo se activa y cómo se usa, y cierra con una advertencia contra estafas: «nunca te pediremos que nos compartas los códigos».</figcaption>
+<figcaption>Cada método explica cómo se activa y cómo se usa. Los que funcionan con códigos cierran con una advertencia contra estafas: «nunca te pediremos que nos compartas los códigos».</figcaption>
 </figure>
 
 > El contenido de ayuda también previene fraudes. Decir en voz alta qué nunca va a pedir la marca le enseña al usuario a reconocer una estafa antes de caer en ella.
 
 ### Escalar
 
-Escribí una sola base en español, localizada para cada país, que se desplegó en Mercado Libre y Mercado Pago de México a Argentina. El equipo de Adaptaciones tomó esa misma base para llevarla al portugués de Brasil.
+Escribí una base en español, que localicé para cada país y que se desplegó en Mercado Libre y Mercado Pago de México a Argentina. El equipo de Adaptaciones tomó esa misma base para llevarla al portugués de Brasil.
 
-Hoy las FAQ siguen en producción en la región, incluidas Argentina y Brasil: un contenido que se sostiene sin reescribirse es un contenido que escala.
+Hoy las FAQ siguen en producción en la región, incluidas Argentina y Brasil.

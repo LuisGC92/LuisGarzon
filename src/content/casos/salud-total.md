@@ -8,6 +8,7 @@ portada: /casos/salud-total/test-1-marco.png
 portadaAlt: Pantalla de inicio de la app de Salud Total con la selección de idioma entre inglés y español.
 rol: UX Writing & Content Design
 alcance: Estrategia de contenido, microcopy y arquitectura de la información
+equipo: Trabajo individual con Diseño y Desarrollo
 sitio:
   texto: saludtotal.us
   url: https://saludtotal.us

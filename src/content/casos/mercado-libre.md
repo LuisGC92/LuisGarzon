@@ -54,7 +54,7 @@ Me reuní con un líder de CX, que me compartió las preguntas sobre métodos de
 
 ### Estructurar
 
-Organicé el contenido en tres niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario: «¿Cómo activo…?», «¿Cómo uso…?», «¿Qué hago si no funciona?».
+Organicé el contenido en tres niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario («¿Cómo activo…?», «¿Cómo uso…?» o «¿Qué hago si no funciona?»).
 
 El índice ya tenía un artículo, «¿Para qué sirven los métodos de verificación?», escrito por otra UX Writer. Trabajé con ella para iterarlo, de modo que funcionara como resumen de los seis métodos y llevara a cada uno.
 
@@ -83,7 +83,7 @@ Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con l
 <img src="/casos/mercado-libre/telefono-marco.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="760" height="1585">
 <img src="/casos/mercado-libre/email-marco.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="760" height="1585">
 </div>
-<figcaption>Cada método explica cómo se activa y cómo se usa. Los que funcionan con códigos cierran con una advertencia contra estafas: «nunca te pediremos que nos compartas los códigos».</figcaption>
+<figcaption>Cada método explica cómo se activa y cómo se usa. Los que funcionan con códigos cierran con una advertencia contra estafas: «Nunca te pediremos que nos compartas los códigos».</figcaption>
 </figure>
 
 > El contenido de ayuda también previene fraudes. Decir en voz alta qué nunca va a pedir la marca le enseña al usuario a reconocer una estafa antes de caer en ella.

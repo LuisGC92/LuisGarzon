@@ -14,7 +14,7 @@ sitio:
 resultadosTitulo: Claridad como *estrategia de confianza*
 resultados:
   - valor: "3"
-    texto: Tipos de evidencia legal traducidos a lenguaje claro — I-360, VAWA y Visa T.
+    texto: Tipos de evidencia legal traducidos a lenguaje claro: I-360, VAWA y Visa T.
   - valor: "4"
     texto: Pasos del proceso reescritos para responder primero la pregunta de seguridad, no la de precio.
   - valor: "5"

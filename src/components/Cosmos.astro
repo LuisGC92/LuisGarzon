@@ -18,20 +18,19 @@ const { intensidad = 'alta' } = Astro.props;
 
 <style>
   .cosmos {
-    /* Modo claro: más intensidad y estrellas más grandes en gris cálido, para que el detalle se note. */
-    --neb: 0.26; --est: 0.7; --e: 1.6px; --col-est: #8a7f74;
+    /* Solo existe de noche: en modo claro el cielo no tiene sentido y se oculta. */
+    display: none;
+    --neb: 0.28; --est: 0.6; --e: 1px; --col-est: var(--texto);
     position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw;
     transform: translateX(-50%); pointer-events: none; overflow: hidden;
     /* Solo transform y opacity se animan: corren en la GPU y no le roban cuadros al titular de puntos.
        Se desvanece hacia los bordes para que no se note dónde empieza ni dónde termina. */
     mask-image: radial-gradient(120% 90% at 60% 40%, #000 35%, transparent 85%);
   }
-  .cosmos--baja { --neb: 0.16; --est: 0.45; }
-  :global(:root[data-theme='dark']) .cosmos { --neb: 0.28; --est: 0.6; --e: 1px; --col-est: var(--texto); }
-  :global(:root[data-theme='dark']) .cosmos--baja { --neb: 0.16; --est: 0.4; }
+  .cosmos--baja { --neb: 0.16; --est: 0.4; }
+  :global(:root[data-theme='dark']) .cosmos { display: block; }
   @media (prefers-color-scheme: dark) {
-    :global(:root:not([data-theme='light'])) .cosmos { --neb: 0.28; --est: 0.6; --e: 1px; --col-est: var(--texto); }
-    :global(:root:not([data-theme='light'])) .cosmos--baja { --neb: 0.16; --est: 0.4; }
+    :global(:root:not([data-theme='light'])) .cosmos { display: block; }
   }
 
   .cosmos__nebulosa {

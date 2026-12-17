@@ -8,7 +8,7 @@ portada: /casos/mercado-libre/indice-marco.png
 portadaAlt: Centro de ayuda de Mercado Libre con el índice «Métodos de verificación» y un artículo por cada método.
 rol: UX Writing
 alcance: FAQ de métodos de verificación, de la investigación a la publicación
-equipo: Trabajo individual, con revisión del Project Leader, iteración de la FAQ «¿Para qué sirven los métodos de verificación?» junto a otra UX Writer y adaptación al portugués del equipo de Adaptaciones
+equipo: Trabajo individual, con iteración de las FAQ según el feedback y adaptación al portugués del equipo de Adaptaciones
 sitio:
   texto: Centro de ayuda de Mercado Libre
   url: https://www.mercadolibre.com.co/ayuda/33218

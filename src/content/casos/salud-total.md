@@ -118,3 +118,10 @@ Con la arquitectura validada, traduje cada *wireframe* a las pantallas reales, d
 Compartí las variantes con el equipo clínico y con abogados referentes para validar la precisión legal y el tono. Reordené los «4 pasos» del proceso después de que varias personas señalaran que necesitaban saber cuándo pagaban antes de saber qué ocurría en la cita.
 
 > Nombrar el miedo del usuario directamente —«esto no pone en riesgo tu proceso»— redujo la carga cognitiva más que cualquier simplificación del vocabulario.
+
+<figure class="galeria">
+<div class="galeria__items galeria__items--uno">
+<img src="/casos/salud-total/faq-sitio.png" alt="Sección «Preguntas Frecuentes» del sitio de Salud Total con 5 preguntas, entre ellas «¿Existe algún riesgo de deportación si participo en la evaluación?»." loading="lazy" width="1600" height="955">
+</div>
+<figcaption><strong>FAQ del sitio:</strong> 5 preguntas reales, tomadas de las solicitudes que ya había recibido el equipo.</figcaption>
+</figure>

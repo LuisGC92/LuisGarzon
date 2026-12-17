@@ -205,6 +205,9 @@ a:hover .flecha { transform: translate(3px, -3px); }
   transition: transform 0.6s var(--ease);
 }
 .galeria__items img:hover { transform: translateY(-6px) scale(1.02); }
+.galeria__items--uno { grid-template-columns: 1fr; }
+.galeria__items--uno img { border-radius: clamp(8px, 1.5vw, 16px); filter: drop-shadow(0 12px 20px rgb(0 0 0 / 0.1)); }
+.galeria__items--uno img:hover { transform: none; }
 .galeria figcaption { margin-top: 1rem; font-size: 0.9375rem; color: var(--texto-suave); }
 .galeria figcaption strong { color: var(--texto); }
 

@@ -71,7 +71,7 @@ El índice ya tenía un artículo, «¿Para qué sirven los métodos de verifica
 
 Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con las heurísticas de Nielsen como criterio de revisión. 5 principios guiaron todas las decisiones:
 
-- **Consistente** *(heurística 4: consistencia y estándares)*. Los 6 métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para todos.
+- **Consistente** *(heurística 4: consistencia y estándares)*. Los 6 métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez que la aprendes, te sirve para todos.
 - **Conciso** *(heurística 8: diseño estético y minimalista)*. Cada artículo abre con la respuesta, sin introducciones, y solo usa pasos numerados cuando hay una secuencia que seguir.
 - **Preciso** *(heurística 2: relación con el mundo real)*. Los pasos nombran cada botón tal como aparece en pantalla, como «Modificar» o «Continuar», e indican cuándo el proceso cambia entre la computadora y el teléfono, como en el código QR.
 - **Autoexplicativo** *(heurística 6: reconocer antes que recordar)*. Los artículos incluyen un enlace que lleva directo a activar el método, para que la persona pase de leer a protegerse sin buscar nada más.

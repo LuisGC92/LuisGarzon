@@ -14,7 +14,7 @@ sitio:
   url: https://saludtotal.us
 resultadosTitulo: Claridad como *estrategia de confianza*
 resultados:
-  - valor: "US$ 800 000"
+  - valor: "US$ 800.000"
     texto: Revenue en 2025.
   - valor: "3"
     texto: "Tipos de evidencia legal traducidos a lenguaje claro: I-360, VAWA y Visa T."

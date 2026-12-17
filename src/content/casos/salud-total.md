@@ -18,7 +18,7 @@ resultados:
     texto: "Tipos de evidencia legal traducidos a lenguaje claro: I-360, VAWA y Visa T."
   - valor: "4"
     texto: Pasos del proceso reescritos para responder primero la pregunta de seguridad, no la de precio.
-  - valor: "5"
+  - valor: "6"
     texto: Preguntas reales, tomadas de solicitudes que ya había recibido el equipo, convertidas en las FAQ del sitio.
   - valor: "US$ 800.000"
     texto: De revenue en 2025.

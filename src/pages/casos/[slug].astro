@@ -63,7 +63,7 @@ const ficha = [
         <ul class="metricas">
           {d.resultados.map((r, i) => (
             <li data-reveal data-delay={`${i * 0.12}s`}>
-              <span class="metricas__valor" data-contar={r.valor}>{r.valor}</span>
+              <span class:list={['metricas__valor', { 'metricas__valor--largo': r.valor.length > 6 }]} data-contar={r.valor}>{r.valor}</span>
               <p>{r.texto}</p>
             </li>
           ))}
@@ -142,6 +142,8 @@ const ficha = [
   .metricas li { padding: 2rem; border-radius: var(--radio); background: var(--superficie); }
   .metricas__valor { display: block; font-family: var(--display); font-weight: 600; font-size: clamp(4rem, 10vw, 7rem); line-height: 1; letter-spacing: -0.06em; color: var(--acento); font-variant-numeric: tabular-nums; }
   .metricas p { margin: 1.25rem 0 0; color: var(--texto-suave); }
+  .metricas li { container-type: inline-size; }
+  .metricas__valor--largo { white-space: nowrap; font-size: min(clamp(4rem, 10vw, 7rem), 17cqi); }
   @media (min-width: 52rem) { .metricas { grid-template-columns: repeat(3, 1fr); } .metricas:has(li:nth-child(4)) { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 51.99rem) {
     .metricas li { position: sticky; top: calc(5rem + var(--i, 0) * 6.25rem); box-shadow: 0 -10px 24px -14px rgb(0 0 0 / .18); }

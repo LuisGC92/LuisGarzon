@@ -9,7 +9,7 @@ import { url } from '../config';
 
 const casos = (await getCollection('casos', ({ data }) => !data.borrador)).sort((a, b) => a.data.orden - b.data.orden);
 
-const disciplinas = ['UX Writing', 'Content Design', 'Sistemas de contenido', 'Localización', 'Microcopy', 'Voz y tono', 'Arquitectura de la información', 'Copywriting', 'Investigación de contenido'];
+const disciplinas = ['UX Writing', 'Content Design', 'Sistemas de contenido', 'Localización', 'Voz y tono', 'Arquitectura de la información', 'Copywriting', 'Investigación de contenido'];
 
 const enfoque = [
   { titulo: 'Claridad antes que ingenio', texto: 'Cada texto existe para que alguien complete una tarea. Si hay que elegir entre sonar bien y entenderse, gana entenderse.' },

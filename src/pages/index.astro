@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import TarjetaCaso from '../components/TarjetaCaso.astro';
 import HeroTecleo from '../components/HeroTecleo.astro';
 import Marcas from '../components/Marcas.astro';
+import Cosmos from '../components/Cosmos.astro';
 import { url } from '../config';
 
 const casos = (await getCollection('casos', ({ data }) => !data.borrador)).sort((a, b) => a.data.orden - b.data.orden);
@@ -19,6 +20,7 @@ const enfoque = [
 
 <Base>
   <section class="hero contenedor">
+    <Cosmos />
     <p class="eyebrow hero__eyebrow">UX Writer & Content Designer</p>
     <HeroTecleo
       base="Diseño el contenido para que las marcas"
@@ -71,7 +73,7 @@ const enfoque = [
 </Base>
 
 <style>
-  .hero { position: relative; padding-block: clamp(4rem, 12vw, 9rem) clamp(3rem, 8vw, 6rem); --ht-tam: clamp(2.5rem, 7.6vw, 7.25rem); }
+  .hero { position: relative; isolation: isolate; padding-block: clamp(4rem, 12vw, 9rem) clamp(3rem, 8vw, 6rem); --ht-tam: clamp(2.5rem, 7.6vw, 7.25rem); }
   .hero__eyebrow { animation: aparecer 1s var(--ease) both; }
   .hero__pie {
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;

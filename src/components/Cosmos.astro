@@ -1,0 +1,71 @@
+---
+/**
+ * Fondo cósmico sutil: una nebulosa en el naranja de la marca que deriva lento
+ * y un campo de estrellas de puntos (mismo lenguaje del titular de puntos).
+ * Decorativo: sin interacción, detrás del contenido, sin movimiento con «reducir movimiento».
+ * Uso: dentro de un contenedor con position: relative e isolation: isolate.
+ * `intensidad` baja el efecto en usos secundarios (p. ej., el cierre del footer).
+ */
+interface Props { intensidad?: 'alta' | 'baja'; }
+const { intensidad = 'alta' } = Astro.props;
+---
+
+<div class:list={['cosmos', `cosmos--${intensidad}`]} aria-hidden="true">
+  <div class="cosmos__nebulosa"></div>
+  <div class="cosmos__estrellas"></div>
+  <div class="cosmos__estrellas cosmos__estrellas--lejos"></div>
+</div>
+
+<style>
+  .cosmos {
+    /* Solo existe de noche: en modo claro el cielo no tiene sentido y se oculta. */
+    display: none;
+    --neb: 0.28; --est: 0.6; --e: 1px; --col-est: var(--texto);
+    position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw;
+    transform: translateX(-50%); pointer-events: none; overflow: hidden;
+    /* Solo transform y opacity se animan: corren en la GPU y no le roban cuadros al titular de puntos.
+       Se desvanece hacia los bordes para que no se note dónde empieza ni dónde termina. */
+    mask-image: radial-gradient(120% 90% at 60% 40%, #000 35%, transparent 85%);
+  }
+  .cosmos--baja { --neb: 0.16; --est: 0.4; }
+  :global(:root[data-theme='dark']) .cosmos { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .cosmos { display: block; }
+  }
+
+  .cosmos__nebulosa {
+    position: absolute; inset: -20%; opacity: var(--neb); will-change: transform;
+    background:
+      radial-gradient(38% 30% at 72% 30%, var(--acento), transparent),
+      radial-gradient(30% 26% at 20% 70%, color-mix(in oklab, var(--acento) 60%, #7a3cff), transparent),
+      radial-gradient(24% 20% at 55% 80%, color-mix(in oklab, var(--acento) 70%, #ffb36b), transparent);
+    animation: deriva 28s ease-in-out infinite alternate;
+  }
+
+  /* Estrellas: puntos de 1 px en mosaicos de tamaños primos para que el patrón no se repita a la vista. */
+  .cosmos__estrellas {
+    position: absolute; inset: 0; opacity: var(--est);
+    background-image:
+      radial-gradient(var(--e) var(--e) at 23px 41px, var(--col-est) 50%, transparent 51%),
+      radial-gradient(var(--e) var(--e) at 97px 13px, var(--col-est) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 151px 89px, var(--acento) 50%, transparent 51%),
+      radial-gradient(var(--e) var(--e) at 61px 127px, var(--col-est) 50%, transparent 51%),
+      radial-gradient(var(--e) var(--e) at 179px 163px, var(--col-est) 50%, transparent 51%);
+    background-size: 197px 181px;
+    animation: titilar 6s ease-in-out infinite alternate; will-change: opacity;
+  }
+  .cosmos__estrellas--lejos {
+    opacity: calc(var(--est) * 0.6); background-size: 263px 241px; background-position: 71px 37px;
+    animation-duration: 9s; animation-delay: -3s;
+  }
+
+  @keyframes deriva {
+    from { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+    to { transform: translate3d(-4%, 3%, 0) rotate(8deg) scale(1.08); }
+  }
+  @keyframes titilar { 50% { opacity: calc(var(--est) * 0.45); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cosmos__nebulosa, .cosmos__estrellas { animation: none; }
+  }
+</style>

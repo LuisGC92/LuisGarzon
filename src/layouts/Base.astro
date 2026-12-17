@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { perfil, url, whatsappUrl } from '../config';
 import Contacto from '../components/Contacto.astro';
 import HeroTecleo from '../components/HeroTecleo.astro';
+import Cosmos from '../components/Cosmos.astro';
 
 interface Props {
   titulo?: string;
@@ -81,6 +82,7 @@ const anio = new Date().getFullYear();
     </main>
 
     <footer class="pie" id="contacto">
+      <Cosmos intensidad="baja" />
       <div class="contenedor">
         <Contacto>
           <div class="pie__cta">
@@ -190,7 +192,7 @@ const anio = new Date().getFullYear();
     .marca { font-size: 0.9375rem; gap: 0.4rem; }
   }
 
-  .pie { margin-top: clamp(6rem, 14vw, 10rem); padding-block: clamp(4rem, 8vw, 6rem) 2rem; border-top: 1px solid var(--borde); }
+  .pie { position: relative; isolation: isolate; margin-top: clamp(6rem, 14vw, 10rem); padding-block: clamp(4rem, 8vw, 6rem) 2rem; border-top: 1px solid var(--borde); }
   /* Cierre con el mismo titular de puntos del hero: apertura y cierre hablan igual. */
   .pie__cta { --ht-tam: clamp(2.5rem, 10vw, 4rem); margin: 0 0 2rem; }
   @media (min-width: 52rem) { .pie__cta { --ht-tam: clamp(3rem, 5.2vw, 4.75rem); } }

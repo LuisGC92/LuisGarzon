@@ -14,14 +14,14 @@ sitio:
   url: https://saludtotal.us
 resultadosTitulo: Claridad como *estrategia de confianza*
 resultados:
-  - valor: "US$ 800.000"
-    texto: De revenue en 2025.
   - valor: "3"
     texto: "Tipos de evidencia legal traducidos a lenguaje claro: I-360, VAWA y Visa T."
   - valor: "4"
     texto: Pasos del proceso reescritos para responder primero la pregunta de seguridad, no la de precio.
   - valor: "5"
     texto: Preguntas reales, tomadas de solicitudes que ya había recibido el equipo, convertidas en las FAQ del sitio.
+  - valor: "US$ 800.000"
+    texto: De revenue en 2025.
 aprendizaje: En contenido legal-clínico, la claridad no compite con la calidez, sino que la genera. Nombrar el miedo del usuario en voz alta funcionó mejor que simplificar el vocabulario.
 ---
 

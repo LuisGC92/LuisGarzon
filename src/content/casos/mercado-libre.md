@@ -44,7 +44,7 @@ aprendizaje: En seguridad, la claridad también protege. Si la gente no entiende
 
 <p class="eyebrow">02 — El proceso</p>
 
-## Cinco pasos para convertir contactos a CX en respuestas a mano
+## 5 pasos para convertir contactos a CX en respuestas a mano
 
 ### Investigar
 
@@ -54,33 +54,33 @@ Me reuní con un líder de CX, que me compartió las preguntas sobre métodos de
 
 ### Estructurar
 
-Organicé el contenido en tres niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario («¿Cómo activo…?», «¿Cómo uso…?» o «¿Qué hago si no funciona?»).
+Organicé el contenido en 3 niveles para que cada persona llegara a su respuesta en pocos toques: un índice general, una sección por método y, dentro de cada una, preguntas formuladas como las haría el usuario («¿Cómo activo…?», «¿Cómo uso…?» o «¿Qué hago si no funciona?»).
 
-El índice ya tenía un artículo, «¿Para qué sirven los métodos de verificación?», escrito por otra UX Writer. Trabajé con ella para iterarlo, de modo que funcionara como resumen de los seis métodos y llevara a cada uno.
+El índice ya tenía un artículo, «¿Para qué sirven los métodos de verificación?», escrito por otra UX Writer. Trabajé con ella para iterarlo, de modo que funcionara como resumen de los 6 métodos y llevara a cada uno.
 
 <figure class="galeria">
 <div class="galeria__items">
 <img src="/casos/mercado-libre/indice-marco.png" alt="Índice «Métodos de verificación» del centro de ayuda, con los artículos de cada método." loading="lazy" width="760" height="1585">
-<img src="/casos/mercado-libre/metodo-marco.png" alt="Sección «Código QR como método de verificación» con dos preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/metodo-marco.png" alt="Sección «Código QR como método de verificación» con 2 preguntas: cómo usarlo y qué hacer si no funciona." loading="lazy" width="760" height="1585">
 <img src="/casos/mercado-libre/pregunta-marco.png" alt="Artículo «¿Cómo uso Código QR como método de verificación?» con pasos separados para computadora y para el navegador del teléfono." loading="lazy" width="760" height="1585">
 </div>
-<figcaption><strong>Tres niveles:</strong> índice, método y pregunta. Escribí los seis métodos de verificación; los demás artículos del índice son de otras personas del equipo.</figcaption>
+<figcaption><strong>3 niveles:</strong> índice, método y pregunta. Escribí los 6 métodos de verificación; los demás artículos del índice son de otras personas del equipo.</figcaption>
 </figure>
 
 ### Redactar
 
-Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con las heurísticas de Nielsen como criterio de revisión. Cinco principios guiaron todas las decisiones:
+Redacté cada FAQ con el manual de voz y tono de Mercado Libre como base y con las heurísticas de Nielsen como criterio de revisión. 5 principios guiaron todas las decisiones:
 
-- **Consistente** *(heurística 4: consistencia y estándares)*. Los seis métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para todos.
+- **Consistente** *(heurística 4: consistencia y estándares)*. Los 6 métodos siguen la misma estructura y la misma ruta, «Tu perfil > Seguridad > Métodos de verificación». Una vez la aprendes, te sirve para todos.
 - **Conciso** *(heurística 8: diseño estético y minimalista)*. Cada artículo abre con la respuesta, sin introducciones, y solo usa pasos numerados cuando hay una secuencia que seguir.
 - **Preciso** *(heurística 2: relación con el mundo real)*. Los pasos nombran cada botón tal como aparece en pantalla, como «Modificar» o «Continuar», e indican cuándo el proceso cambia entre la computadora y el teléfono, como en el código QR.
 - **Autoexplicativo** *(heurística 6: reconocer antes que recordar)*. Los artículos incluyen un enlace que lleva directo a activar el método, para que la persona pase de leer a protegerse sin buscar nada más.
-- **Escalable**. Un mismo patrón para los seis métodos, fácil de mantener y de adaptar a cada país y a otro idioma.
+- **Escalable**. Un mismo patrón para los 6 métodos, fácil de mantener y de adaptar a cada país y a otro idioma.
 
 <figure class="galeria">
 <div class="galeria__items">
-<img src="/casos/mercado-libre/authenticator-marco.png" alt="Artículo «¿Cómo activo Google Authenticator como método de verificación?» con un enlace directo para activarlo y cinco pasos numerados." loading="lazy" width="760" height="1585">
-<img src="/casos/mercado-libre/telefono-marco.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con dos pasos y la advertencia «Evita fraudes»." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/authenticator-marco.png" alt="Artículo «¿Cómo activo Google Authenticator como método de verificación?» con un enlace directo para activarlo y 5 pasos numerados." loading="lazy" width="760" height="1585">
+<img src="/casos/mercado-libre/telefono-marco.png" alt="Artículo «¿Cómo uso mi número de celular como método de verificación?» con 2 pasos y la advertencia «Evita fraudes»." loading="lazy" width="760" height="1585">
 <img src="/casos/mercado-libre/email-marco.png" alt="Artículo «¿Cómo uso mi e-mail como método de verificación?» con la advertencia de no compartir los códigos con nadie." loading="lazy" width="760" height="1585">
 </div>
 <figcaption>Cada método explica cómo se activa y cómo se usa. Los que funcionan con códigos cierran con una advertencia contra estafas: «Nunca te pediremos que nos compartas los códigos».</figcaption>

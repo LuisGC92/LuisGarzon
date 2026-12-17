@@ -2,7 +2,7 @@
 titulo: Salud Total
 anio: 2025
 orden: 1
-resumen: Convertir un proceso legal y clínico —difícil de explicar y más difícil de vivir— en una experiencia que las personas puedan entender, confiar y seguir hasta el final.
+resumen: Convertir un proceso legal y clínico —difícil de explicar y más difícil de vivir— en una experiencia que las personas puedan entender, en la que puedan confiar y que puedan seguir hasta el final.
 etiquetas: [Estrategia de contenido, Onboarding, Arquitectura de la información]
 portada: /casos/salud-total/test-1-marco.png
 portadaAlt: Pantalla de inicio de la app de Salud Total con la selección de idioma entre inglés y español.
@@ -18,7 +18,7 @@ resultados:
   - valor: "4"
     texto: Pasos del proceso reescritos para responder primero la pregunta de seguridad, no la de precio.
   - valor: "5"
-    texto: Preguntas frecuentes reales convertidas en el FAQ, tomadas de solicitudes que ya había recibido el equipo.
+    texto: Preguntas reales, tomadas de solicitudes que ya había recibido el equipo, convertidas en las FAQ del sitio.
 aprendizaje: En contenido legal-clínico, la claridad no compite con la calidez, sino que la genera. Nombrar el miedo del usuario en voz alta funcionó mejor que simplificar el vocabulario.
 ---
 
@@ -39,7 +39,7 @@ aprendizaje: En contenido legal-clínico, la claridad no compite con la calidez,
 
 <p class="eyebrow">02 — El proceso de diseño</p>
 
-## Cinco etapas para traducir un proceso legal en una conversación humana
+## 5 etapas para traducir un proceso legal en una conversación humana
 
 ### Empatizar
 
@@ -47,7 +47,7 @@ Revisé conversaciones reales entre el equipo y los solicitantes, junto con las 
 
 > **Hallazgo:** la mayoría de las dudas no eran sobre el precio, sino sobre qué pasaría con su información y si el proceso podía perjudicar su caso.
 
-A partir de esas conversaciones construí tres perfiles con niveles distintos de confianza digital, para diseñar un contenido que sirviera a los tres al mismo tiempo:
+A partir de esas conversaciones construí 3 perfiles con niveles distintos de confianza digital, para diseñar un contenido que sirviera a los tres al mismo tiempo:
 
 <div class="personas">
 <article class="persona">
@@ -80,7 +80,7 @@ A partir de esas conversaciones construí tres perfiles con niveles distintos de
 
 El problema de contenido central: la página hablaba en términos legales y clínicos («evaluación de intake», «VAWA») sin traducirlos a lo que la persona realmente necesitaba saber primero.
 
-> **Soy candidato, es seguro contar mi historia y esto ayuda a mi caso:** las tres cosas que el sitio debía confirmar antes de pedir cualquier acción.
+> **Soy candidato, es seguro contar mi historia y esto ayuda a mi caso:** las 3 cosas que el sitio debía confirmar antes de pedir cualquier acción.
 
 ### Idear
 
@@ -98,7 +98,7 @@ Con la arquitectura validada, traduje cada *wireframe* a las pantallas reales, d
 <img src="/casos/salud-total/onboarding-2-marco.png" alt="Onboarding, paso 2: «Luego, un especialista te contactará por videollamada para asistirte en tu proceso»." loading="lazy" width="760" height="1585">
 <img src="/casos/salud-total/onboarding-3-marco.png" alt="Onboarding, paso 3: «Al finalizar, obtendrás tu informe. Este documento será clave en tu proceso»." loading="lazy" width="760" height="1585">
 </div>
-<figcaption><strong>Onboarding:</strong> tres pantallas para fijar expectativas —qué se le va a pedir a la persona y por qué— antes de que comparta cualquier dato sensible.</figcaption>
+<figcaption><strong>Onboarding:</strong> 3 pantallas para fijar expectativas —qué se le va a pedir a la persona y por qué— antes de que comparta cualquier dato sensible.</figcaption>
 </figure>
 
 ### Testear
@@ -109,7 +109,7 @@ Con la arquitectura validada, traduje cada *wireframe* a las pantallas reales, d
 <img src="/casos/salud-total/test-2-marco.png" alt="Índice del cuestionario con secciones como Infancia, Educación, Proceso migratorio, Trabajo, Situaciones difíciles y Actualidad." loading="lazy" width="760" height="1585">
 <img src="/casos/salud-total/test-3-marco.png" alt="Pantalla de inicio de sesión con correo electrónico, contraseña y la opción de continuar con Google." loading="lazy" width="760" height="1585">
 </div>
-<figcaption>Dos decisiones se probaron directamente con el equipo: la advertencia de que el idioma no se puede cambiar después y los nombres de cada sección del cuestionario, que debían sonar como categorías de vida, no como campos de un formulario.</figcaption>
+<figcaption>2 decisiones se probaron directamente con el equipo: la advertencia de que el idioma no se puede cambiar después y los nombres de cada sección del cuestionario, que debían sonar como categorías de vida, no como campos de un formulario.</figcaption>
 </figure>
 
 Compartí las variantes con el equipo clínico y con abogados referentes para validar la precisión legal y el tono. Reordené los «4 pasos» del proceso después de que varias personas señalaran que necesitaban saber cuándo pagaban antes de saber qué ocurría en la cita.

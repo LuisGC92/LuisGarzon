@@ -14,6 +14,8 @@ sitio:
   url: https://saludtotal.us
 resultadosTitulo: Claridad como *estrategia de confianza*
 resultados:
+  - valor: "800 000"
+    texto: Dólares en ingresos en 2025.
   - valor: "3"
     texto: "Tipos de evidencia legal traducidos a lenguaje claro: I-360, VAWA y Visa T."
   - valor: "4"

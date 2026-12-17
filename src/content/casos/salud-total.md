@@ -1,6 +1,6 @@
 ---
 titulo: Salud Total
-anio: 2025
+anio: 2026
 orden: 1
 resumen: Convertir un proceso legal y clínico —difícil de explicar y más difícil de vivir— en una experiencia que las personas puedan entender, en la que puedan confiar y que puedan seguir hasta el final.
 etiquetas: [Estrategia de contenido, Onboarding, Arquitectura de la información]

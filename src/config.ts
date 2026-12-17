@@ -8,6 +8,8 @@ export const perfil = {
   whatsapp: '+57 316 829 01 86',
   // Clave de acceso de Web3Forms (web3forms.com). Sin ella, el formulario no envía.
   web3forms: '70d3779f-4f92-438f-9b25-2af76c526ad6',
+  // Token de Cloudflare Web Analytics. Es público: va visible en el código de la página.
+  cloudflare: '91a2d4e160b040ecab4743fc5b9bcca9',
 };
 
 /** Enlace de WhatsApp con un mensaje inicial ya escrito. */

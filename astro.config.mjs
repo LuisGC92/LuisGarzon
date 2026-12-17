@@ -32,14 +32,15 @@ export default defineConfig({
   trailingSlash: 'ignore',
   markdown: { processor: unified({ rehypePlugins: [rehypeBase] }), syntaxHighlight: false },
   // Política de seguridad de contenido: solo se ejecuta el código propio del sitio
-  // (Astro firma cada script y estilo con un hash) y solo se envían datos a Web3Forms.
+  // (Astro firma cada script y estilo con un hash) y solo se envían datos a Web3Forms
+  // (formulario) y a Cloudflare Web Analytics (conteo de visitas, sin cookies).
   security: {
     csp: {
       directives: [
         "default-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self' https://api.web3forms.com",
+        "connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com",
         "form-action 'self' https://api.web3forms.com",
         "base-uri 'self'",
         "object-src 'none'",

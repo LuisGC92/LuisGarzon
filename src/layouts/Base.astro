@@ -100,6 +100,20 @@ const anio = new Date().getFullYear();
       </div>
     </footer>
 
+    <div hidden id="analitica" data-token={perfil.cloudflare} data-src={url('/vendor/cf-beacon.js')}></div>
+    <script>
+      // Analítica sin cookies (Cloudflare Web Analytics). El script es una copia fija alojada
+      // en el propio sitio, y solo se carga en el dominio publicado, no en pruebas locales.
+      const analitica = document.getElementById('analitica');
+      if (analitica?.dataset.token && location.hostname === 'luisgc92.github.io') {
+        const s = document.createElement('script');
+        s.defer = true;
+        s.src = analitica.dataset.src!;
+        s.dataset.cfBeacon = JSON.stringify({ token: analitica.dataset.token });
+        document.head.append(s);
+      }
+    </script>
+
     <script>
       // Revelado progresivo al hacer scroll. Los bloques del Markdown se marcan aquí,
       // antes de observar, para que ninguno quede oculto.

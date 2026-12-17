@@ -1,6 +1,6 @@
 // Datos personales del sitio. Edita aquí y se actualizan en todas las páginas.
 export const perfil = {
-  nombre: 'Luis Garzón',
+  nombre: 'Luis E. Garzón',
   rol: 'UX Writer & Content Designer',
   // Deja en blanco lo que no quieras mostrar; el enlace se oculta solo.
   email: '',

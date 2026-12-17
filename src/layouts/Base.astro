@@ -39,10 +39,10 @@ const anio = new Date().getFullYear();
     <meta property="og:description" content={descripcion} />
     <meta property="og:type" content="website" />
     <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn, correo). -->
-    <meta property="og:image" content={new URL(url('/og-3.jpg'), Astro.site)} />
+    <meta property="og:image" content={new URL(url('/og-4.jpg'), Astro.site)} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Luis Garzón: «Diseño el contenido para que las marcas se entiendan». UX Writer y Content Designer." />
+    <meta property="og:image:alt" content="Luis E. Garzón: «Diseño el contenido para que las marcas se entiendan». UX Writer y Content Designer." />
     <meta property="og:locale" content="es_CO" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
@@ -174,6 +174,7 @@ const anio = new Date().getFullYear();
     color: var(--texto); cursor: pointer; transition: transform 0.6s var(--ease), border-color 0.3s;
   }
   .tema:hover { transform: rotate(180deg); border-color: var(--texto); }
+  .tema, .wa { flex-shrink: 0; }
   .wa {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
     height: 2.4rem; padding-inline: 0.95rem; border-radius: 999px; white-space: nowrap;
@@ -185,18 +186,22 @@ const anio = new Date().getFullYear();
     .wa { width: 2.4rem; padding: 0; }
     .wa__texto { display: none; }
   }
-  @media (max-width: 30rem) {
+  @media (max-width: 37.5rem) {
     nav a { padding-inline: 0.55rem; font-size: 0.875rem; }
     .cabecera__fila { gap: 0.5rem; }
     .nav__contacto { display: none !important; }
   }
-  @media (max-width: 22.5rem) {
+  @media (max-width: 26rem) {
     nav a { padding-inline: 0.4rem; font-size: 0.8125rem; }
     .tema, .wa { width: 2.1rem; height: 2.1rem; }
     .cabecera__fila { gap: 0.3rem; }
     nav ul { gap: 0; }
     nav a { padding-inline: 0.35rem; }
     .marca { font-size: 0.9375rem; gap: 0.4rem; }
+  }
+  @media (max-width: 21rem) {
+    .marca { font-size: 0.875rem; letter-spacing: -0.03em; }
+    nav a { padding-inline: 0.3rem; font-size: 0.78125rem; }
   }
 
   .pie { position: relative; isolation: isolate; margin-top: clamp(6rem, 14vw, 10rem); padding-block: clamp(4rem, 8vw, 6rem) 2rem; border-top: 1px solid var(--borde); }

@@ -40,12 +40,12 @@ const habilidades = [
       </div>
 
       <div class="habilidades">
-        {habilidades.map((h, i) => (
-          <div data-reveal data-delay={`${i * 0.1}s`}>
-            <h2>{h.grupo}</h2>
-            <ul>{h.items.map((it) => logos[it]
-              ? <li class="herramienta"><span class="herramienta__logo" set:html={limpiar(logos[it])} />{it}</li>
-              : <li>{it}</li>)}</ul>
+        {habilidades.map((h) => (
+          <div>
+            <h2 data-reveal>{h.grupo}</h2>
+            <ul>{h.items.map((it, i) => logos[it]
+              ? <li class="herramienta" data-reveal data-delay={`${(i * 0.06).toFixed(2)}s`}><span class="herramienta__logo" set:html={limpiar(logos[it])} />{it}</li>
+              : <li data-reveal data-delay={`${(i * 0.06).toFixed(2)}s`}>{it}</li>)}</ul>
           </div>
         ))}
       </div>
@@ -68,7 +68,9 @@ const habilidades = [
   .habilidades { display: grid; gap: 2.5rem; }
   .habilidades h2 { font-size: 0.8125rem; font-family: var(--sans); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--acento-texto); margin-bottom: 1rem; }
   .habilidades ul { list-style: none; margin: 0; padding: 0; }
-  .habilidades li { padding: 0.75rem 0; border-bottom: 1px solid var(--borde); font-family: var(--display); font-size: 1.25rem; letter-spacing: -0.02em; transition: padding 0.4s var(--ease), color 0.3s; }
+  .habilidades li { padding: 0.75rem 0; border-bottom: 1px solid var(--borde); font-family: var(--display); font-size: 1.25rem; letter-spacing: -0.02em; transition: opacity 0.9s var(--ease) var(--delay, 0s), transform 0.9s var(--ease) var(--delay, 0s), padding 0.4s var(--ease), color 0.3s; }
+  /* La lista se arma en cascada, con el mismo fundido leve de la bio. El desfase va solo en la entrada: el hover responde al instante. */
+  :global(.js) .habilidades [data-reveal]:not(.visible) { transform: translateY(10px); }
   .habilidades li:hover { padding-left: 0.5rem; color: var(--acento-texto); }
   .herramienta { display: flex; align-items: center; gap: 0.75rem; }
   .herramienta__logo { display: inline-flex; flex: none; width: 1.25rem; height: 1.25rem; color: var(--texto-suave); transition: color 0.3s; }
@@ -83,7 +85,7 @@ const habilidades = [
     :global(.js) .trozo[data-reveal]:not(.visible) { transform: translateY(10px); }
   }
   @media (min-width: 52rem) { :global(.js) .trozo[data-reveal] { opacity: 1; transform: none; transition: none; } }
-  @media (prefers-reduced-motion: reduce) { :global(.js) .trozo[data-reveal]:not(.visible) { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { :global(.js) .trozo[data-reveal]:not(.visible), :global(.js) .habilidades [data-reveal]:not(.visible) { transform: none; } }
   @media (min-width: 52rem) { .sobre__cuerpo { grid-template-columns: 1.1fr 1fr; } }
   @keyframes aparecer { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 </style>

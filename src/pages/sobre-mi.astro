@@ -29,10 +29,10 @@ const habilidades = [
 
     <div class="sobre__cuerpo">
       <div class="sobre__texto" data-reveal>
-        <p>Soy {perfil.nombre}, UX Writer y Content Designer. Empecé en la publicidad, donde aprendí a escribir para persuadir. En el producto digital aprendí algo más difícil: escribir para que una persona complete una tarea sin dudar. Hoy sumo más de 8 años en contenido, 4 de ellos en UX, para marcas de Latinoamérica y Estados Unidos.</p>
-        <p>He diseñado y localizado contenido para Mercado Libre, Mercado Pago, DiDi, Itaú y Mercedes-Benz, entre otras marcas. En Mercado Libre, mis FAQ de métodos de verificación redujeron en 40 % los contactos a atención al cliente. En iMigrate, Salud Total y Virtual Screening, marcas de Legal Tech, lideré la estrategia de contenido de 3 productos que sumaron 2,5 millones de dólares en ingresos en su primer año.</p>
-        <p>Trabajo en la intersección entre el lenguaje, el comportamiento de las personas y los objetivos de negocio. Diseño y documento sistemas de contenido escalables —guías de voz y tono, patrones de microcopy, flujos conversacionales y criterios de accesibilidad— junto a equipos de producto, diseño y desarrollo, tanto en productos maduros como en etapa temprana.</p>
-        <p class="sobre__firma">Creo en el lenguaje como interfaz: cada palabra puede facilitar una acción, reducir una fricción o generar confianza.</p>
+        <p><span class="trozo" data-reveal>Soy {perfil.nombre}, UX Writer y Content Designer. Empecé en la publicidad, donde aprendí a escribir para persuadir.</span> <span class="trozo" data-reveal>En el producto digital aprendí algo más difícil: escribir para que una persona complete una tarea sin dudar.</span> <span class="trozo" data-reveal>Hoy sumo más de 8 años en contenido, 4 de ellos en UX, para marcas de Latinoamérica y Estados Unidos.</span></p>
+        <p><span class="trozo" data-reveal>He diseñado y localizado contenido para Mercado Libre, Mercado Pago, DiDi, Itaú y Mercedes-Benz, entre otras marcas.</span> <span class="trozo" data-reveal>En Mercado Libre, mis FAQ de métodos de verificación redujeron en 40 % los contactos a atención al cliente.</span> <span class="trozo" data-reveal>En iMigrate, Salud Total y Virtual Screening, marcas de Legal Tech, lideré la estrategia de contenido de 3 productos que sumaron 2,5 millones de dólares en ingresos en su primer año.</span></p>
+        <p><span class="trozo" data-reveal>Trabajo en la intersección entre el lenguaje, el comportamiento de las personas y los objetivos de negocio.</span> <span class="trozo" data-reveal>Diseño y documento sistemas de contenido escalables —guías de voz y tono, patrones de microcopy, flujos conversacionales y criterios de accesibilidad— junto a equipos de producto, diseño y desarrollo, tanto en productos maduros como en etapa temprana.</span></p>
+        <p class="sobre__firma"><span class="trozo" data-reveal>Creo en el lenguaje como interfaz: cada palabra puede facilitar una acción, reducir una fricción o generar confianza.</span></p>
       </div>
 
       <div class="habilidades">
@@ -67,6 +67,16 @@ const habilidades = [
   .herramienta__logo { display: inline-flex; flex: none; width: 1.25rem; height: 1.25rem; color: var(--texto-suave); transition: color 0.3s; }
   .herramienta__logo :global(svg) { width: 100%; height: 100%; fill: currentColor; }
   .herramienta:hover .herramienta__logo { color: var(--acento-texto); }
+  /* En mobile la bio se lee por ideas: cada trozo es un bloque corto que aparece con un fundido leve al hacer scroll.
+     En escritorio los trozos no se notan: los párrafos siguen corridos y el texto entra completo. */
+  @media (max-width: 51.99rem) {
+    :global(.js) .sobre__texto[data-reveal] { opacity: 1; transform: none; }
+    .sobre__texto p { margin-bottom: 0; }
+    .trozo { display: block; margin-bottom: 1.75rem; }
+    :global(.js) .trozo[data-reveal]:not(.visible) { transform: translateY(10px); }
+  }
+  @media (min-width: 52rem) { :global(.js) .trozo[data-reveal] { opacity: 1; transform: none; transition: none; } }
+  @media (prefers-reduced-motion: reduce) { :global(.js) .trozo[data-reveal]:not(.visible) { transform: none; } }
   @media (min-width: 52rem) { .sobre__cuerpo { grid-template-columns: 1.1fr 1fr; } }
   @keyframes aparecer { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 </style>

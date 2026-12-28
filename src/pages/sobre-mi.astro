@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Cosmos from '../components/Cosmos.astro';
 import { perfil } from '../config';
 import figma from '../assets/herramientas/figma.svg?raw';
 import google from '../assets/herramientas/google.svg?raw';
@@ -24,8 +25,11 @@ const habilidades = [
 
 <Base titulo="Conóceme" descripcion={`Quién es ${perfil.nombre} y cómo trabaja como ${perfil.rol}.`}>
   <section class="contenedor sobre">
-    <p class="eyebrow aparecer">Conóceme</p>
-    <h1 class="sobre__titulo aparecer">Publicista que se especializó en que <em>las interfaces se entiendan</em></h1>
+    <div class="sobre__cabeza">
+      <Cosmos />
+      <p class="eyebrow aparecer">Conóceme</p>
+      <h1 class="sobre__titulo aparecer">Publicista que se especializó en que <em>las interfaces se entiendan</em></h1>
+    </div>
 
     <div class="sobre__cuerpo">
       <div class="sobre__texto" data-reveal>
@@ -50,11 +54,14 @@ const habilidades = [
 </Base>
 
 <style>
-  .sobre { padding-top: clamp(4rem, 10vw, 8rem); }
+  /* Apertura con el mismo cielo del home. El espacio inferior va aquí para que la nebulosa se desvanezca antes de la bio. */
+  .sobre__cabeza { position: relative; isolation: isolate; padding-block: clamp(4rem, 10vw, 8rem) clamp(3rem, 8vw, 6rem); }
   .aparecer { animation: aparecer 1s var(--ease) both; }
+  /* Aquí no hay una línea que cierre el cielo, como en el home: baja un poco sobre la bio y se funde sin corte. */
+  .sobre__cabeza :global(.cosmos) { bottom: -8rem; mask-image: linear-gradient(#000 45%, transparent 100%); }
   .sobre__titulo { font-size: clamp(2.5rem, 7vw, 5.75rem); letter-spacing: -0.05em; max-width: 16ch; animation-delay: 0.08s; }
   .sobre__titulo em { color: var(--acento); }
-  .sobre__cuerpo { display: grid; gap: clamp(3rem, 8vw, 6rem); margin-top: clamp(3rem, 8vw, 6rem); }
+  .sobre__cuerpo { position: relative; display: grid; gap: clamp(3rem, 8vw, 6rem); }
   .sobre__texto p { font-size: clamp(1.125rem, 2vw, 1.3125rem); line-height: 1.6; margin: 0 0 1.5rem; max-width: 40ch; }
   /* Principio personal: cierra la bio como firma, con la serif itálica de los acentos del sitio. */
   .sobre__firma { font-family: var(--serif); font-style: italic; font-size: clamp(1.375rem, 2.6vw, 1.75rem) !important; line-height: 1.35 !important; color: var(--acento-texto); margin-top: 2.5rem !important; }
